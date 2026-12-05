@@ -15,8 +15,9 @@
   <div class="phone"><iframe id="f" src="jp/index.html" title="preview"></iframe></div>
   <script>
     var l = (new URLSearchParams(location.search)).get('l') || 'jp';
+    var t = (new URLSearchParams(location.search)).get('t') || '';
     var f = document.getElementById('f');
-    f.src = l + '/index.html';
+    f.src = l + '/index.html' + (t ? '?v=' + encodeURIComponent(t) : '');
     // hide scrollbars inside the phone frame so the layout uses the full 390px
     f.addEventListener('load', function () {
       try {
