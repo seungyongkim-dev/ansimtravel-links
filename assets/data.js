@@ -144,11 +144,12 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_tw/' },
         { k: 'blog', u: 'https://ansimtravel.pixnet.net/blog' }
       ],
-      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
         'kl-skycapsule': '青沙浦海岸列車・海景第一排',
         'kl-busanpass': '30 多個景點免費玩',
-        'kl-lotte-market': '12 月限定・免費入場'
+        'kl-lotte-market': '12 月限定・免費入場',
+        'kk-songdo': '釜山松島・海上纜車 事前預約'
       },
       sections: [
         {
@@ -180,6 +181,7 @@ window.ANSIM = {
           key: 'busan', icon: '🚡', label: '釜山', items: [
             { id: 'kl-skycapsule', t: '釜山天空膠囊列車', s: '青沙浦・海雲台藍線公園', u: 'https://www.klook.com/zh-TW/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: '釜山廣安里遊艇之旅', s: '₩24,000 起', u: 'https://www.kkday.com/zh-tw/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
+            { id: 'kk-songdo', t: '松島海上纜車', s: '事前預約・折扣', u: 'https://www.kkday.com/zh-tw/product/19674-busan-air-cruise-songdo-marine-cable-car-ticket-south-korea?cid=28242' },
             { id: 'kl-busanpass', t: 'VISIT BUSAN PASS 釜山通行證', s: '', u: 'https://www.klook.com/zh-TW/activity/81576-visit-busan-pass/?aid=144469' }
           ]
         },
@@ -198,11 +200,12 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_en' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_en/' }
       ],
-      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
         'kl-skycapsule': 'Haeundae Blueline Park, Busan',
         'kl-busanpass': '30+ attractions, one pass',
-        'kl-lotte-market': 'December only, free entry'
+        'kl-lotte-market': 'December only, free entry',
+        'kk-songdo': 'Songdo Beach, Busan — book ahead'
       },
       sections: [
         {
@@ -229,6 +232,7 @@ window.ANSIM = {
           key: 'busan', icon: '🚡', label: 'Busan', items: [
             { id: 'kl-skycapsule', t: 'Busan Sky Capsule', s: 'Haeundae Blueline Park', u: 'https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: 'Gwangalli yacht tour', s: 'From ₩24,000', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
+            { id: 'kk-songdo', t: 'Songdo Marine Cable Car', s: 'Advance ticket', u: 'https://www.kkday.com/en/product/19674?cid=28242' },
             { id: 'kl-busanpass', t: 'Visit Busan Pass', s: 'Free entry to 30+ attractions', u: 'https://www.klook.com/en-US/activity/81576-visit-busan-pass/?aid=144469' }
           ]
         },
