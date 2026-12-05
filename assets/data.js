@@ -1,0 +1,294 @@
+/* =========================================================================
+   안심트래블(Ansim Travel) 자체 링크허브 - 링크 데이터 (단일 소스)
+   -------------------------------------------------------------------------
+   * 2026-12-05 라이브 링크트리에서 href 원문 그대로 추출한 URL입니다.
+     제휴 파라미터(aid=144469 / cid=28242 / AFF-t8umrvl / tpk.ro 코드 /
+     go.stay22.com 코드 / Bounce 코드)를 절대 줄이거나 바꾸지 마세요.
+   * 각 항목: { id, t: 제목, s: 부제(선택), u: URL }
+   * cat(카테고리)은 sections 의 key 로 정해집니다.
+   * featured 는 아래 items 의 id 를 참조합니다.
+   ========================================================================= */
+window.ANSIM = {
+  siteName: 'Ansim Travel',
+  order: ['jp', 'tw', 'en', 'ar'],
+
+  ui: {
+    jp: {
+      htmlLang: 'ja', label: '日本語', short: 'JP', dir: 'ltr',
+      channel: 'アンシムの韓国旅ガイド',
+      handle: '@ansimtravel_jp',
+      tagline: '韓国旅行の役立つ情報・予約リンクまとめ（※PRを含みます）',
+      featured: '今週のピックアップ',
+      all: 'すべて',
+      hint: 'カテゴリーをタップすると開きます',
+      linksTitle: '予約・おすすめリンク',
+      follow: 'チャンネル',
+      prTitle: 'PR・広告表記',
+      pr: 'このページのリンクにはアフィリエイト（PR）リンクが含まれます。ご予約・ご購入いただくと当チャンネルに紹介料が入ることがありますが、お客様のお支払い額は変わりません。',
+      top: 'ページ上部へ',
+      lang: '言語'
+    },
+    tw: {
+      htmlLang: 'zh-Hant-TW', label: '繁體中文', short: 'TW', dir: 'ltr',
+      channel: '安心旅遊 Ansim Travel',
+      handle: '@ansimtravel_tw',
+      tagline: '首爾・釜山自由行資訊與預約連結整理（部分含聯盟連結 PR）',
+      featured: '本週精選',
+      all: '全部',
+      hint: '點選分類即可展開',
+      linksTitle: '預約與推薦連結',
+      follow: '頻道',
+      prTitle: '聯盟連結揭露（PR）',
+      pr: '本頁部分連結為聯盟行銷（PR）連結。您透過連結完成預訂或購買時，本頻道可能獲得回饋，但您的價格不會因此改變。',
+      top: '回到頂部',
+      lang: '語言'
+    },
+    en: {
+      htmlLang: 'en', label: 'English', short: 'EN', dir: 'ltr',
+      channel: 'Ansim Travel Korea',
+      handle: '@ansimtravel_en',
+      tagline: 'Seoul & Busan travel guides — airport transfer, eSIM, luggage storage, K-beauty and real local spots. Some links are affiliate (PR).',
+      featured: "This week's picks",
+      all: 'All',
+      hint: 'Tap a category to expand',
+      linksTitle: 'Book & explore',
+      follow: 'Follow',
+      prTitle: 'Affiliate disclosure',
+      pr: 'Some links on this page are affiliate links (PR). We may earn a commission when you book or buy through them, at no extra cost to you.',
+      top: 'Back to top',
+      lang: 'Language'
+    },
+    ar: {
+      htmlLang: 'ar', label: 'العربية', short: 'AR', dir: 'rtl',
+      channel: 'أنسيم للسفر كوريا',
+      handle: '@ansimtravel_ar',
+      tagline: 'دليلك العربي إلى كوريا: سيول وبوسان — توصيل خاص من المطار، فنادق، حلال، سبا. (بعض الروابط PR)',
+      featured: 'مختارات هذا الأسبوع',
+      all: 'الكل',
+      hint: 'اضغط على التصنيف لعرض روابطه',
+      linksTitle: 'الحجز والتجارب',
+      follow: 'القناة',
+      prTitle: 'إفصاح الروابط الترويجية',
+      pr: 'بعض الروابط في هذه الصفحة روابط تسويق بالعمولة (PR). قد نحصل على عمولة عند الحجز أو الشراء عبرها، دون أي تكلفة إضافية عليك.',
+      top: 'إلى الأعلى',
+      lang: 'اللغة'
+    }
+  },
+
+  langs: {
+    /* ---------------------------------------------------------------- JP */
+    jp: {
+      socials: [
+        { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_jp' },
+        { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_jp/' },
+        { k: 'blog', u: 'https://ameblo.jp/ansimtravel-jp' }
+      ],
+      featured: ['kk-songdo', 'kl-busanpass', 'kl-lotte-market'],
+      featuredSub: {
+        'kk-songdo': '釜山・冬の海を空中散歩',
+        'kl-busanpass': '30以上の観光地が無料',
+        'kl-lotte-market': '12月限定・無料入場'
+      },
+      sections: [
+        {
+          key: 'hotel', icon: '🏨', label: 'ホテル・宿', items: [
+            { id: 'st-seoul', t: 'ソウル ホテル料金比較', s: 'Booking.com・Agoda・Expedia', u: 'https://go.stay22.com/ansimtravel/t4bhlUcy3N' },
+            { id: 'kl-courtyard', t: 'マゴク コートヤード・バイ・マリオット', s: 'ソウル植物園のすぐ隣', u: 'https://www.klook.com/ja/hotels/detail/245671-courtyard-by-marriott-seoul-botanic-park/?aid=144469' }
+          ]
+        },
+        {
+          key: 'transport', icon: '🚇', label: '交通・eSIM', items: [
+            { id: 'kl-arex', t: 'AREX 空港直通列車 割引チケット', s: '仁川空港↔ソウル駅 43分', u: 'https://www.klook.com/ja/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=144469' },
+            { id: 'kl-tmoney', t: 'T-moneyカード（空港受取）', s: '10,000ウォン入り', u: 'https://www.klook.com/ja/activity/18054-klook-t-money-card-seoul/?aid=144469' },
+            { id: 'kiwitaxi', t: '仁川空港→ソウル 貸切送迎', s: '英語ドライバー・定額', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'airalo', t: '韓国eSIM', s: '日本語プラン一覧', u: 'https://airalo.tpk.ro/Ol6P3IiW' }
+          ]
+        },
+        {
+          key: 'seoul', icon: '🏙️', label: 'ソウル', items: [
+            { id: 'kl-lotte-market', t: 'ロッテタウン クリスマスマーケット', s: '無料入場・日本語', u: 'https://www.klook.com/ja/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
+            { id: 'kl-lotte-world', t: 'ロッテワールド＋マーケット優先入場', s: '41,000ウォン', u: 'https://www.klook.com/ja/activity/251-lotte-world-seoul/?aid=144469' },
+            { id: 'kl-hyundai', t: 'ザ・現代ソウル クリスマスビレッジ', s: '外国人予約', u: 'https://www.klook.com/ja/activity/182181-fast-track-the-hyundai-seoul-christmas-market-ticket/?aid=144469' },
+            { id: 'kl-everland', t: 'エバーランド1日券', s: 'パンダ家族5匹', u: 'https://www.klook.com/ja/activity/252-everland-seoul/?aid=144469' },
+            { id: 'kl-everland-shuttle', t: 'エバーランド往復シャトルバス', s: '', u: 'https://www.klook.com/ja/activity/14421-everland-shuttle-bus-seoul/?aid=144469' },
+            { id: 'kl-hanriver', t: '漢江イーランドクルーズ', s: '', u: 'https://www.klook.com/ja/activity/6874-eland-han-river-cruise-seoul/?aid=144469' },
+            { id: 'cr-hanok', t: '韓屋プライベートあかすり', s: '女性専用', u: 'https://creatrip.com/ja/spot/14686?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-seolha', t: '弘大 韓屋あかすり・ヘッドスパ', s: 'THE SEOL:HA', u: 'https://creatrip.com/ja/spot/15130?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-sparex', t: '東大門 SPAREX チムジルバン', s: '', u: 'https://creatrip.com/ja/spot/13261?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-hongdae-sauna', t: '弘大24時間 蒸し風呂', s: '', u: 'https://creatrip.com/ja/spot/13512?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-hanbok', t: '景福宮 韓服レンタル', s: '', u: 'https://creatrip.com/ja/spot/11006?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' }
+          ]
+        },
+        {
+          key: 'busan', icon: '🚡', label: 'プサン', items: [
+            { id: 'kl-skycapsule', t: '釜山スカイカプセル', s: '青沙浦・ブルーライン', u: 'https://www.klook.com/ja/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
+            { id: 'kk-yacht', t: '釜山・広安里ヨットツアー', s: '₩24,000〜', u: 'https://www.kkday.com/ja/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
+            { id: 'kk-songdo', t: '松島海上ケーブルカー', s: '事前予約・割引', u: 'https://www.kkday.com/ja/product/19674-busan-air-cruise-songdo-marine-cable-car-ticket-south-korea?cid=28242' },
+            { id: 'kl-busanpass', t: 'ビジット釜山パス', s: '釜山の観光地がお得', u: 'https://www.klook.com/ja/activity/81576-visit-busan-pass/?aid=144469' },
+            { id: 'kk-koreapass', t: '韓国ツアー・パス', s: '', u: 'https://www.kkday.com/ja/product/138477-visit-busan-pass-discount-free-attractions?cid=28242' }
+          ]
+        },
+        {
+          key: 'luggage', icon: '🧳', label: '荷物預かり', items: [
+            { id: 'bounce', t: 'スーツケース預かり', s: 'Bounce・事前予約OK', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
+            { id: 'radical', t: 'ソウルの荷物預かり', s: 'Radical Storage', u: 'https://radicalstorage.tpk.ro/T5tOZWqp' }
+          ]
+        }
+      ]
+    },
+
+    /* ---------------------------------------------------------------- TW */
+    tw: {
+      socials: [
+        { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_tw' },
+        { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_tw/' },
+        { k: 'blog', u: 'https://ansimtravel.pixnet.net/blog' }
+      ],
+      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featuredSub: {
+        'kl-skycapsule': '青沙浦海岸列車・海景第一排',
+        'kl-busanpass': '30 多個景點免費玩',
+        'kl-lotte-market': '12 月限定・免費入場'
+      },
+      sections: [
+        {
+          key: 'hotel', icon: '🏨', label: '住宿', items: [
+            { id: 'st-seoul', t: '首爾住宿比價', s: 'Booking.com・Agoda・Expedia', u: 'https://go.stay22.com/ansimtravel/YnvzDPzmy3' }
+          ]
+        },
+        {
+          key: 'transport', icon: '🚇', label: '交通・eSIM', items: [
+            { id: 'kl-arex', t: 'AREX 機場快線 優惠票', s: '仁川機場↔首爾站 43 分', u: 'https://www.klook.com/zh-TW/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=144469' },
+            { id: 'kiwitaxi', t: '仁川機場→首爾 專車接送', s: '英文司機・固定價', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'airalo', t: '韓國 eSIM', s: '繁體中文方案', u: 'https://airalo.tpk.ro/f3zXXsqz' }
+          ]
+        },
+        {
+          key: 'seoul', icon: '🏙️', label: '首爾', items: [
+            { id: 'kl-lotte-market', t: '樂天城聖誕市集 免費入場券', s: '需預約', u: 'https://www.klook.com/zh-TW/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
+            { id: 'kl-lotte-world', t: '樂天世界＋聖誕市集快速通關', s: '₩41,000', u: 'https://www.klook.com/zh-TW/activity/251-lotte-world-seoul/?aid=144469' },
+            { id: 'kl-hyundai', t: '首爾現代百貨 聖誕村', s: '外國人門票預約', u: 'https://www.klook.com/zh-TW/activity/182181-fast-track-the-hyundai-seoul-christmas-market-ticket/?aid=144469' },
+            { id: 'kl-hanriver', t: '首爾漢江遊船門票', s: '', u: 'https://www.klook.com/zh-TW/activity/6874-eland-han-river-cruise-seoul/?aid=144469' },
+            { id: 'cr-hanok', t: '韓屋私人傳統搓澡', s: '女性專用', u: 'https://creatrip.com/zh-TW/spot/14686?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-seolha', t: '弘大韓屋搓澡・頭部SPA', s: 'THE SEOL:HA', u: 'https://creatrip.com/zh-TW/spot/15130?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-hongdae-sauna', t: '弘大 24 小時汗蒸幕', s: '', u: 'https://creatrip.com/zh-TW/spot/13512?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-sparex', t: '東大門 SPAREX 汗蒸幕', s: '', u: 'https://creatrip.com/zh-TW/spot/13261?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-hanbok', t: '景福宮韓服租借', s: '', u: 'https://creatrip.com/zh-TW/spot/11006?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' }
+          ]
+        },
+        {
+          key: 'busan', icon: '🚡', label: '釜山', items: [
+            { id: 'kl-skycapsule', t: '釜山天空膠囊列車', s: '青沙浦・海雲台藍線公園', u: 'https://www.klook.com/zh-TW/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
+            { id: 'kk-yacht', t: '釜山廣安里遊艇之旅', s: '₩24,000 起', u: 'https://www.kkday.com/zh-tw/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
+            { id: 'kl-busanpass', t: 'VISIT BUSAN PASS 釜山通行證', s: '', u: 'https://www.klook.com/zh-TW/activity/81576-visit-busan-pass/?aid=144469' }
+          ]
+        },
+        {
+          key: 'luggage', icon: '🧳', label: '行李寄放', items: [
+            { id: 'bounce', t: '弘大・明洞 行李寄放 9 折', s: 'Bounce', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
+            { id: 'radical', t: '首爾行李寄放', s: 'Radical Storage', u: 'https://radicalstorage.tpk.ro/T5tOZWqp' }
+          ]
+        }
+      ]
+    },
+
+    /* ---------------------------------------------------------------- EN */
+    en: {
+      socials: [
+        { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_en' },
+        { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_en/' }
+      ],
+      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featuredSub: {
+        'kl-skycapsule': 'Haeundae Blueline Park, Busan',
+        'kl-busanpass': '30+ attractions, one pass',
+        'kl-lotte-market': 'December only, free entry'
+      },
+      sections: [
+        {
+          key: 'hotel', icon: '🏨', label: 'Hotels', items: [
+            { id: 'st-seoul', t: 'Seoul hotels — compare prices', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/xRSHJZse8p' }
+          ]
+        },
+        {
+          key: 'transport', icon: '🚇', label: 'Transport & eSIM', items: [
+            { id: 'kl-tmoney', t: 'T-money card — pick up at Incheon Airport', s: '₩10,000 loaded', u: 'https://www.klook.com/en-US/activity/18054-klook-t-money-card-seoul/?aid=144469' },
+            { id: 'kiwitaxi', t: 'Incheon Airport → Seoul private transfer', s: 'Fixed fare, English driver', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'airalo', t: 'Korea eSIM — ready before you land', s: 'Airalo', u: 'https://airalo.tpk.ro/olLfRpYq' }
+          ]
+        },
+        {
+          key: 'seoul', icon: '🏙️', label: 'Seoul', items: [
+            { id: 'kl-lotte-market', t: 'Lotte Town Christmas Market', s: 'Free timed-entry ticket', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
+            { id: 'kl-lotte-world', t: 'Lotte World + market fast pass', s: '₩41,000', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
+            { id: 'kl-hanriver', t: 'Han River E-land cruise tickets', s: '', u: 'https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=144469' },
+            { id: 'cr-sparex', t: 'Korean sauna & jjimjilbang, Dongdaemun', s: 'Creatrip', u: 'https://creatrip.com/en/spot/13261?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' }
+          ]
+        },
+        {
+          key: 'busan', icon: '🚡', label: 'Busan', items: [
+            { id: 'kl-skycapsule', t: 'Busan Sky Capsule', s: 'Haeundae Blueline Park', u: 'https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
+            { id: 'kk-yacht', t: 'Gwangalli yacht tour', s: 'From ₩24,000', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
+            { id: 'kl-busanpass', t: 'Visit Busan Pass', s: 'Free entry to 30+ attractions', u: 'https://www.klook.com/en-US/activity/81576-visit-busan-pass/?aid=144469' }
+          ]
+        },
+        {
+          key: 'luggage', icon: '🧳', label: 'Luggage storage', items: [
+            { id: 'bounce', t: 'Luggage storage in Seoul', s: 'Bounce — book ahead', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' }
+          ]
+        }
+      ]
+    },
+
+    /* ---------------------------------------------------------------- AR */
+    ar: {
+      socials: [
+        { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_ar' },
+        { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_ar/' }
+      ],
+      featured: ['kl-signiel', 'kl-lotte-market', 'kk-yacht'],
+      featuredSub: {
+        'kl-signiel': 'إطلالة برج لوتي — الحجز بالإنجليزية',
+        'kl-lotte-market': 'ديسمبر فقط — دخول مجاني',
+        'kk-yacht': 'من 24,000 وون'
+      },
+      sections: [
+        {
+          key: 'hotel', icon: '🏨', label: 'الفنادق', items: [
+            { id: 'st-seoul', t: 'قارِن أسعار فنادق سيول', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/Xz-GgKQnHw' },
+            { id: 'kl-signiel', t: 'سيغنيل سيول — فندق في برج لوتي', s: 'الحجز بالإنجليزية', u: 'https://www.klook.com/en-AE/hotels/detail/558233-signiel-seoul/?aid=144469' },
+            { id: 'kl-fourseasons', t: 'فورسيزونز سيول — خمس نجوم في وسط المدينة', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=Four+Seasons+Hotel+Seoul&aid=144469' },
+            { id: 'kl-banyan', t: 'بان يان تري كلوب آند سبا', s: 'منتجع في وسط سيول', u: 'https://www.klook.com/en-AE/search/result/?query=Banyan+Tree+Club+Seoul&aid=144469' },
+            { id: 'kl-parkhyatt', t: 'بارك حياة سيول — فندق في كانغنام', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=Park+Hyatt+Seoul&aid=144469' },
+            { id: 'kl-shilla', t: 'فندق شيلا سيول — الفخامة الكلاسيكية', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=The+Shilla+Seoul&aid=144469' }
+          ]
+        },
+        {
+          key: 'transport', icon: '✈️', label: 'المطار والتنقل', items: [
+            { id: 'kiwitaxi-ar', t: 'سيارة خاصة من مطار إنتشون إلى سيول', s: 'بريميوم حتى ٦ أشخاص', u: 'https://kiwitaxi.tpk.ro/XRwxKu0v' },
+            { id: 'tp-welcome', t: 'استقبال باسمك في المطار', s: 'Welcome Pickups — سائق يتحدث الإنجليزية', u: 'https://tp.media/r?campaign_id=627&marker=812611&p=8919&sub_id=wp_icn_ar&trs=607502&u=https%253A%252F%252Fwww.welcomepickups.com%252Fseoul%252Fairport-transfer%252F' },
+            { id: 'tp-gettransfer', t: 'ليموزين وسيارات فاخرة مع سائق', s: 'GetTransfer — اختر الفئة', u: 'https://tp.media/r?campaign_id=147&marker=812611&p=4439&sub_id=gt_icn_ar&trs=607502&u=https%253A%252F%252Fgettransfer.com%252Fen%252Fdirections%252Fsouthkorea%252Fseoul%252Fairports%252Ficn' },
+            { id: 'kl-escort', t: 'مرافقة VIP في مطار إنتشون', s: 'والمسار السريع للمؤهلين فقط', u: 'https://www.klook.com/en-AE/activity/165331-incheon-airport-private-escort-service-fast-track-service/?aid=144469' },
+            { id: 'kl-muslim', t: 'سيارة مسلم فرندلي مع سائق — يوم كامل', s: '', u: 'https://www.klook.com/en-AE/activity/127691-muslim-friendly-seoul-car-charter/?aid=144469' },
+            { id: 'airalo-ar', t: 'شريحة بيانات eSIM لكوريا', s: 'تبدأ من ٤ دولارات — Airalo', u: 'https://airalo.tpk.ro/EZHaaJn6' }
+          ]
+        },
+        {
+          key: 'seoul', icon: '🏙️', label: 'سيول', items: [
+            { id: 'kl-lotte-market', t: 'سوق كريسماس لوتي تاون 2026', s: 'تذكرة دخول مجانية', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
+            { id: 'kl-lotte-world', t: 'لوتي وورلد + أولوية دخول السوق', s: '41,000 وون', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
+            { id: 'kl-temple', t: 'عشاء خاص: مطبخ المعبد الحاصل على ميشلان', s: 'بلا لحم ولا كحول', u: 'https://www.klook.com/en-AE/activity/214126-seoul-private-premium-buddhist-temple-journey-michelin-dining/?aid=144469' },
+            { id: 'cr-spa15528', t: 'سبا خاص لك وحدك — غرفة ١:١', s: 'في شنشا وأبغوجونغ', u: 'https://creatrip.com/en/spot/15528?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-yacht11442', t: 'يخت خاص على نهر هان — القارب كاملًا لك', s: 'بلا كحول على متنه', u: 'https://creatrip.com/en/spot/11442?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
+            { id: 'cr-home', t: 'تجارب سيول: عناية بالبشرة وحجوزات محلية', s: 'Creatrip', u: 'https://creatrip.com/?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' }
+          ]
+        },
+        {
+          key: 'busan', icon: '🚡', label: 'بوسان', items: [
+            { id: 'kk-yacht', t: 'جولة يخت غوانغالي في بوسان', s: 'من 24,000 وون — الحجز بالإنجليزية', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' }
+          ]
+        }
+      ]
+    }
+  }
+};
