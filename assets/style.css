@@ -258,7 +258,7 @@ body[data-lang="ar"] .avatar { color: #10210F; }
   scrollbar-width: none;
   padding: 12px 2px 12px;
   margin: 8px -2px 2px;
-  background: linear-gradient(to bottom, var(--bg) 72%, color-mix(in srgb, var(--bg) 0%, transparent));
+  background: linear-gradient(to bottom, var(--bg) 72%, rgba(255, 255, 255, 0));
   backdrop-filter: blur(6px);
 }
 .tabs::-webkit-scrollbar { display: none; }
@@ -379,7 +379,7 @@ body[data-lang="ar"] .link { background: var(--bg2); }
   letter-spacing: .01em;
   color: var(--accent-ink);
   background: var(--accent-soft);
-  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border: 1px solid var(--line);
   border-radius: 999px;
   padding: 4px 8px;
   white-space: nowrap;

@@ -173,6 +173,7 @@
 
   function apply(cat, scroll) {
     state.cat = cat;
+    if (!secWrap) return;
     var nodes = secWrap.querySelectorAll('details.sec');
     var firstOpen = true;
 
@@ -194,7 +195,7 @@
     var feats = document.getElementById('featured');
     if (feats) feats.hidden = cat !== 'all';
 
-    Array.prototype.forEach.call(tabs.querySelectorAll('.tab'), function (b) {
+    Array.prototype.forEach.call(tabs ? tabs.querySelectorAll('.tab') : [], function (b) {
       var on = b.dataset.cat === cat;
       b.classList.toggle('on', on);
       if (on && scroll) {
