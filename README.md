@@ -12,12 +12,18 @@ jp/index.html       일본어 (アンシムの韓国旅ガイド)
 tw/index.html       번체중문 (安心旅遊 Ansim Travel)
 en/index.html       영어 (Ansim Travel Korea)
 ar/index.html       아랍어 (أنسيم للسفر كوريا) — dir="rtl"
+preview.html        390×844 폰 프레임 미리보기 (?l=jp|tw|en|ar&t=캐시버스터)
 assets/data.js      ★ 링크 데이터 (단일 소스)
 assets/app.js       렌더링·탭·아코디언·RTL 처리
 assets/style.css    디자인(채널별 팔레트)
-assets/og.png       SNS 공유 이미지 (1200×630)
+assets/hero-*.jpg   상단 히어로 배너 (채널 공식 일러스트, 언어별 색보정 780×320)
+assets/avatar.jpg   채널 프로필 아바타
+assets/og.jpg       SNS 공유 이미지 1200×630 (og:image)
+assets/icon-180.png iOS 홈화면 아이콘
 assets/favicon.svg
 ```
+
+상단 이미지는 채널 공식 배너 아트(`downloads/ansimtravel_winter_spa_tw/banner_bg_raw.png`, 텍스트 없는 원본)를 잘라 언어별로 색보정한 것입니다. 디자인을 바꿀 때는 `assets/hero-<언어>.jpg`만 교체하면 됩니다. HTML 은 `assets/style.css?v=N` 처럼 버전 쿼리를 달고 있으니 **CSS 를 고치면 N 을 올려 주세요**(GitHub Pages 캐시 10분).
 
 ## 링크를 추가·수정할 때
 
