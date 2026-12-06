@@ -189,7 +189,7 @@ window.ANSIM = {
         },
         {
           key: 'luggage', icon: '🧳', label: '行李寄放', items: [
-            { id: 'bounce', t: '韓國行李寄放（Bounce）', s: '首爾・釜山・濟州等全國車站周邊', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
+            { id: 'bounce', t: '韓國行李寄放（Bounce）', s: '首爾・釜山・濟州 車站周邊', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
             { id: 'radical', t: '首爾行李寄放', s: 'Radical Storage', u: 'https://radicalstorage.tpk.ro/T5tOZWqp' }
           ]
         }
