@@ -161,7 +161,7 @@ window.ANSIM = {
         {
           key: 'transport', icon: '🚇', label: '交通・eSIM', items: [
             { id: 'kl-arex', t: 'AREX 機場快線 優惠票', s: '仁川機場↔首爾站 43 分', u: 'https://www.klook.com/zh-TW/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=144469' },
-            { id: 'kl-korea-rail', t: 'KTX 韓國鐵路車票（首爾↔釜山）', s: '韓國鐵道公社官方合作夥伴・提前 3 個月', u: 'https://www.klook.com/zh-TW/korea-rail/?aid=144469' },
+            { id: 'kl-korea-rail', t: 'KTX 韓國鐵路車票（首爾↔釜山）', s: '韓國鐵道公社官方合作夥伴・提前3個月', u: 'https://www.klook.com/zh-TW/korea-rail/?aid=144469' },
             { id: 'kiwitaxi', t: '仁川機場→首爾 專車接送', s: '英文司機・固定價', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
             { id: 'airalo', t: '韓國 eSIM', s: '繁體中文方案', u: 'https://airalo.tpk.ro/f3zXXsqz' }
           ]
