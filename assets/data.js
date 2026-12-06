@@ -189,7 +189,7 @@ window.ANSIM = {
         },
         {
           key: 'luggage', icon: '🧳', label: '行李寄放', items: [
-            { id: 'bounce', t: '弘大・明洞 行李寄放 9 折', s: 'Bounce', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
+            { id: 'bounce', t: '韓國行李寄放（Bounce）', s: '首爾・釜山・濟州等全國車站周邊', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
             { id: 'radical', t: '首爾行李寄放', s: 'Radical Storage', u: 'https://radicalstorage.tpk.ro/T5tOZWqp' }
           ]
         }
@@ -241,7 +241,7 @@ window.ANSIM = {
         },
         {
           key: 'luggage', icon: '🧳', label: 'Luggage storage', items: [
-            { id: 'bounce', t: 'Luggage storage in Seoul', s: 'Bounce — book ahead', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' }
+            { id: 'bounce', t: 'Luggage storage across Korea', s: 'Seoul · Busan · Jeju & more', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' }
           ]
         }
       ]
