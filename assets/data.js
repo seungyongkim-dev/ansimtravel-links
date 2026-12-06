@@ -99,6 +99,7 @@ window.ANSIM = {
         {
           key: 'transport', icon: '🚇', label: '交通・eSIM', items: [
             { id: 'kl-arex', t: 'AREX 空港直通列車 割引チケット', s: '仁川空港↔ソウル駅 43分', u: 'https://www.klook.com/ja/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=144469' },
+            { id: 'kl-korea-rail', t: 'KTX・韓国鉄道 乗車券', s: 'ソウル↔プサン 2.5時間・3ヶ月前から予約', u: 'https://www.klook.com/ja/korea-rail/?aid=144469' },
             { id: 'kl-tmoney', t: 'T-moneyカード（空港受取）', s: '10,000ウォン入り', u: 'https://www.klook.com/ja/activity/18054-klook-t-money-card-seoul/?aid=144469' },
             { id: 'kiwitaxi', t: '仁川空港→ソウル 貸切送迎', s: '英語ドライバー・定額', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
             { id: 'airalo', t: '韓国eSIM', s: '日本語プラン一覧', u: 'https://airalo.tpk.ro/Ol6P3IiW' }
@@ -160,6 +161,7 @@ window.ANSIM = {
         {
           key: 'transport', icon: '🚇', label: '交通・eSIM', items: [
             { id: 'kl-arex', t: 'AREX 機場快線 優惠票', s: '仁川機場↔首爾站 43 分', u: 'https://www.klook.com/zh-TW/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=144469' },
+            { id: 'kl-korea-rail', t: 'KTX 韓國鐵路車票（首爾↔釜山）', s: '韓國鐵道公社官方合作夥伴・可提前 3 個月預訂', u: 'https://www.klook.com/zh-TW/korea-rail/?aid=144469' },
             { id: 'kiwitaxi', t: '仁川機場→首爾 專車接送', s: '英文司機・固定價', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
             { id: 'airalo', t: '韓國 eSIM', s: '繁體中文方案', u: 'https://airalo.tpk.ro/f3zXXsqz' }
           ]
@@ -215,6 +217,7 @@ window.ANSIM = {
         },
         {
           key: 'transport', icon: '🚇', label: 'Transport & eSIM', items: [
+            { id: 'kl-korea-rail', t: 'KTX rail tickets — Seoul ↔ Busan', s: 'Official Korail partner · book 3 months ahead', u: 'https://www.klook.com/en-US/korea-rail/?aid=144469' },
             { id: 'kl-tmoney', t: 'T-money card — pick up at Incheon Airport', s: '₩10,000 loaded', u: 'https://www.klook.com/en-US/activity/18054-klook-t-money-card-seoul/?aid=144469' },
             { id: 'kiwitaxi', t: 'Incheon Airport → Seoul private transfer', s: 'Fixed fare, English driver', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
             { id: 'airalo', t: 'Korea eSIM — ready before you land', s: 'Airalo', u: 'https://airalo.tpk.ro/olLfRpYq' }
@@ -269,6 +272,7 @@ window.ANSIM = {
         },
         {
           key: 'transport', icon: '✈️', label: 'المطار والتنقل', items: [
+            { id: 'kl-korea-rail', t: 'تذاكر قطار KTX — سيول ↔ بوسان', s: 'شريك كوريل الرسمي — الحجز بالإنجليزية', u: 'https://www.klook.com/en-AE/korea-rail/?aid=144469' },
             { id: 'kiwitaxi-ar', t: 'سيارة خاصة من مطار إنتشون إلى سيول', s: 'بريميوم حتى ٦ أشخاص', u: 'https://kiwitaxi.tpk.ro/XRwxKu0v' },
             { id: 'tp-welcome', t: 'استقبال باسمك في المطار', s: 'Welcome Pickups — سائق يتحدث الإنجليزية', u: 'https://tp.media/r?campaign_id=627&marker=812611&p=8919&sub_id=wp_icn_ar&trs=607502&u=https%253A%252F%252Fwww.welcomepickups.com%252Fseoul%252Fairport-transfer%252F' },
             { id: 'tp-gettransfer', t: 'ليموزين وسيارات فاخرة مع سائق', s: 'GetTransfer — اختر الفئة', u: 'https://tp.media/r?campaign_id=147&marker=812611&p=4439&sub_id=gt_icn_ar&trs=607502&u=https%253A%252F%252Fgettransfer.com%252Fen%252Fdirections%252Fsouthkorea%252Fseoul%252Fairports%252Ficn' },

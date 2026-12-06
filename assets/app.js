@@ -38,7 +38,7 @@
   var ICON = {
     'st-seoul': '🏨', 'kl-courtyard': '🏨', 'kl-signiel': '🏨', 'kl-fourseasons': '🏨',
     'kl-banyan': '🌿', 'kl-parkhyatt': '🏨', 'kl-shilla': '🏨',
-    'kl-arex': '🚅', 'kl-tmoney': '🚇', 'kiwitaxi': '🚕', 'kiwitaxi-ar': '🚘',
+    'kl-arex': '🚅', 'kl-korea-rail': '🚄', 'kl-tmoney': '🚇', 'kiwitaxi': '🚕', 'kiwitaxi-ar': '🚘',
     'airalo': '📱', 'airalo-ar': '📱',
     'kl-lotte-market': '🎄', 'kl-lotte-world': '🎡', 'kl-hyundai': '🎁',
     'kl-everland': '🐼', 'kl-everland-shuttle': '🚌', 'kl-hanriver': '🚢',
