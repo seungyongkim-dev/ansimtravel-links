@@ -241,7 +241,7 @@ window.ANSIM = {
         },
         {
           key: 'luggage', icon: '🧳', label: 'Luggage storage', items: [
-            { id: 'bounce', t: 'Luggage storage across Korea', s: 'Seoul · Busan · Jeju & more', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' }
+            { id: 'bounce', t: 'Luggage storage in Korea', s: 'Seoul · Busan · Jeju & more', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' }
           ]
         }
       ]
