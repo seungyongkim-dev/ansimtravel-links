@@ -230,7 +230,7 @@ window.ANSIM = {
         {
           key: 'hotel', icon: '🏨', label: 'Hotels', items: [
             { id: 'st-seoul', t: 'Seoul hotels — compare prices', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/xRSHJZse8p' },
-            { id: 'kl-grandjosun', t: 'Grand Josun Busan', s: 'Haeundae Beach, ocean-view rooms', u: 'https://www.klook.com/en-US/hotels/detail/1018022-grand-josun-busan/?aid=144469' }
+            { id: 'kl-grandjosun', t: 'Grand Josun Busan', s: 'Haeundae Beach · ocean view', u: 'https://www.klook.com/en-US/hotels/detail/1018022-grand-josun-busan/?aid=144469' }
           ]
         },
         {
@@ -338,7 +338,7 @@ window.ANSIM = {
             { id: 'kl-banyan', t: 'بان يان تري كلوب آند سبا', s: 'منتجع في وسط سيول', u: 'https://www.klook.com/en-AE/search/result/?query=Banyan+Tree+Club+Seoul&aid=144469' },
             { id: 'kl-parkhyatt', t: 'بارك حياة سيول — فندق في كانغنام', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=Park+Hyatt+Seoul&aid=144469' },
             { id: 'kl-shilla', t: 'فندق شيلا سيول — الفخامة الكلاسيكية', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=The+Shilla+Seoul&aid=144469' },
-            { id: 'kl-grandjosun', t: 'غراند جوسون بوسان', s: 'شاطئ هايونداي — إطلالات بحرية', u: 'https://www.klook.com/en-AE/hotels/detail/1018022-grand-josun-busan/?aid=144469' }
+            { id: 'kl-grandjosun', t: 'غراند جوسون بوسان', s: 'شاطئ هايونداي · إطلالات بحرية', u: 'https://www.klook.com/en-AE/hotels/detail/1018022-grand-josun-busan/?aid=144469' }
           ]
         },
         {
