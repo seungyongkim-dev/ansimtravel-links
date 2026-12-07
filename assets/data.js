@@ -264,9 +264,10 @@ window.ANSIM = {
 
     /* ---------------------------------------------------------------- ES */
     es: {
-      /* Canal en español aún sin abrir: no se enlazan redes sociales todavía.
-         Al abrir YouTube/Instagram, añade aquí { k: 'youtube', u: '...' }. */
-      socials: [],
+      socials: [
+        { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_es' },
+        { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_es/' }
+      ],
       featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
         'kl-skycapsule': 'Haeundae Blueline Park, Busan',
