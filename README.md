@@ -2,7 +2,9 @@
 
 링크트리(linktr.ee)를 대체하기 위한 **자체 모바일 웹 허브**입니다. GitHub Pages로 배포되는 정적 사이트이며, 서버·빌드 과정 없이 HTML/CSS/JS 파일 그대로 동작합니다.
 
-- 일본: `/jp/` · 대만: `/tw/` · 영어: `/en/` · 아랍: `/ar/` (루트 `/`는 언어 선택 화면)
+- 일본: `/jp/` · 대만: `/tw/` · 영어: `/en/` · 스페인어: `/es/` · 아랍: `/ar/` (루트 `/`는 언어 선택 화면)
+
+> 스페인어판(`/es/`, Ansim Travel Corea)은 아직 전용 유튜브·인스타 채널을 열기 전이라 **소셜 아이콘 없이** 링크만 먼저 라이브로 띄워 둔 상태입니다. 채널을 만들면 `data.js` 의 `langs.es.socials` 에 주소를 넣고 `es/index.html` 헤더에 아이콘을 추가하세요. 제휴 링크는 `/en/` 과 100% 동일하게 유지합니다.
 
 ## 폴더 구조
 
@@ -11,12 +13,14 @@ index.html          언어 선택(루트)
 jp/index.html       일본어 (アンシムの韓国旅ガイド)
 tw/index.html       번체중문 (安心旅遊 Ansim Travel)
 en/index.html       영어 (Ansim Travel Korea)
+es/index.html       스페인어 (Ansim Travel Corea) — 중남미·스페인 중립 스페인어
 ar/index.html       아랍어 (أنسيم للسفر كوريا) — dir="rtl"
-preview.html        390×844 폰 프레임 미리보기 (?l=jp|tw|en|ar&t=캐시버스터)
+preview.html        390×844 폰 프레임 미리보기 (?l=jp|tw|en|es|ar&t=캐시버스터&w=360)
 assets/data.js      ★ 링크 데이터 (단일 소스)
 assets/app.js       렌더링·탭·아코디언·RTL 처리
 assets/style.css    디자인(채널별 팔레트)
 assets/hero-*.jpg   상단 히어로 배너 (채널 공식 일러스트, 언어별 색보정 780×320)
+                    — hero-es.jpg 는 공식 아트가 없어 hero-en.jpg 를 스페인 톤(골든 하이라이트·틸 섀도)으로 색보정한 것
 assets/avatar.jpg   채널 프로필 아바타
 assets/og.jpg       SNS 공유 이미지 1200×630 (og:image)
 assets/icon-180.png iOS 홈화면 아이콘
@@ -27,7 +31,7 @@ assets/favicon.svg
 
 ## 링크를 추가·수정할 때
 
-1. `assets/data.js` 의 `langs.<jp|tw|en|ar>.sections` 에서 해당 카테고리(`hotel` · `transport` · `seoul` · `busan` · `luggage`)에 항목을 추가합니다.
+1. `assets/data.js` 의 `langs.<jp|tw|en|es|ar>.sections` 에서 해당 카테고리(`hotel` · `transport` · `seoul` · `busan` · `luggage`)에 항목을 추가합니다.
 
 ```js
 { id: 'kl-new-item', t: '제목', s: '부제(선택)', u: 'https://...' }

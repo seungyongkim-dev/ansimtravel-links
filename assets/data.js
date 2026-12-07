@@ -10,7 +10,7 @@
    ========================================================================= */
 window.ANSIM = {
   siteName: 'Ansim Travel',
-  order: ['jp', 'tw', 'en', 'ar'],
+  order: ['jp', 'tw', 'en', 'es', 'ar'],
 
   ui: {
     jp: {
@@ -57,6 +57,21 @@ window.ANSIM = {
       pr: 'Some links on this page are affiliate links (PR). We may earn a commission when you book or buy through them, at no extra cost to you.',
       top: 'Back to top',
       lang: 'Language'
+    },
+    es: {
+      htmlLang: 'es', label: 'Español', short: 'ES', dir: 'ltr',
+      channel: 'Ansim Travel Corea',
+      handle: '',
+      tagline: 'Guía de Seúl y Busan: traslado desde el aeropuerto, eSIM, consigna de equipaje y K-beauty. Algunos enlaces son de afiliados (PR).',
+      featured: 'Recomendados de la semana',
+      all: 'Todo',
+      hint: 'Toca una categoría para abrirla',
+      linksTitle: 'Reserva y explora',
+      follow: 'Canal',
+      prTitle: 'Aviso de afiliados',
+      pr: 'Algunos enlaces de esta página son de afiliados (PR). Podemos recibir una comisión cuando reservas o compras a través de ellos, sin coste adicional para ti.',
+      top: 'Volver arriba',
+      lang: 'Idioma'
     },
     ar: {
       htmlLang: 'ar', label: 'العربية', short: 'AR', dir: 'rtl',
@@ -242,6 +257,56 @@ window.ANSIM = {
         {
           key: 'luggage', icon: '🧳', label: 'Luggage storage', items: [
             { id: 'bounce', t: 'Luggage storage in Korea', s: 'Seoul · Busan · Jeju & more', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' }
+          ]
+        }
+      ]
+    },
+
+    /* ---------------------------------------------------------------- ES */
+    es: {
+      /* Canal en español aún sin abrir: no se enlazan redes sociales todavía.
+         Al abrir YouTube/Instagram, añade aquí { k: 'youtube', u: '...' }. */
+      socials: [],
+      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
+      featuredSub: {
+        'kl-skycapsule': 'Haeundae Blueline Park, Busan',
+        'kl-busanpass': 'Más de 30 atracciones con un pase',
+        'kl-lotte-market': 'Solo en diciembre, entrada gratis',
+        'kk-songdo': 'Playa de Songdo, Busan — reserva antes'
+      },
+      sections: [
+        {
+          key: 'hotel', icon: '🏨', label: 'Hoteles', items: [
+            { id: 'st-seoul', t: 'Hoteles en Seúl — compara precios', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/xRSHJZse8p' }
+          ]
+        },
+        {
+          key: 'transport', icon: '🚇', label: 'Transporte y eSIM', items: [
+            { id: 'kl-korea-rail', t: 'Billetes KTX — Seúl ↔ Busan', s: 'Socio oficial de Korail · con 3 meses de antelación', u: 'https://www.klook.com/en-US/korea-rail/?aid=144469' },
+            { id: 'kl-tmoney', t: 'Tarjeta T-money — recógela en el aeropuerto de Incheon', s: '₩10,000 cargados', u: 'https://www.klook.com/en-US/activity/18054-klook-t-money-card-seoul/?aid=144469' },
+            { id: 'kiwitaxi', t: 'Traslado privado aeropuerto de Incheon → Seúl', s: 'Tarifa fija, conductor que habla inglés', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'airalo', t: 'eSIM de Corea — lista antes de aterrizar', s: 'Datos para Corea, sin SIM física', u: 'https://airalo.tpk.ro/olLfRpYq' }
+          ]
+        },
+        {
+          key: 'seoul', icon: '🏙️', label: 'Seúl', items: [
+            { id: 'kl-lotte-market', t: 'Mercado navideño de Lotte Town', s: 'Entrada gratuita con hora reservada', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
+            { id: 'kl-lotte-world', t: 'Lotte World + pase rápido del mercado', s: '₩41,000', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
+            { id: 'kl-hanriver', t: 'Crucero por el río Han (E-land)', s: '', u: 'https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=144469' },
+            { id: 'cr-sparex', t: 'Sauna coreana y jjimjilbang, Dongdaemun', s: 'Creatrip', u: 'https://creatrip.com/en/spot/13261?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' }
+          ]
+        },
+        {
+          key: 'busan', icon: '🚡', label: 'Busan', items: [
+            { id: 'kl-skycapsule', t: 'Sky Capsule de Busan', s: 'Haeundae Blueline Park', u: 'https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
+            { id: 'kk-yacht', t: 'Paseo en yate por Gwangalli', s: 'Desde ₩24,000', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
+            { id: 'kk-songdo', t: 'Teleférico marino de Songdo', s: 'Entrada anticipada', u: 'https://www.kkday.com/en/product/19674?cid=28242' },
+            { id: 'kl-busanpass', t: 'Visit Busan Pass', s: 'Entrada gratis a más de 30 atracciones', u: 'https://www.klook.com/en-US/activity/81576-visit-busan-pass/?aid=144469' }
+          ]
+        },
+        {
+          key: 'luggage', icon: '🧳', label: 'Consigna de equipaje', items: [
+            { id: 'bounce', t: 'Consigna de equipaje en Corea', s: 'Seúl · Busan · Jeju y más', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' }
           ]
         }
       ]

@@ -16,7 +16,14 @@
   <script>
     var l = (new URLSearchParams(location.search)).get('l') || 'jp';
     var t = (new URLSearchParams(location.search)).get('t') || '';
+    var w = parseInt((new URLSearchParams(location.search)).get('w'), 10) || 390;
+    var h = parseInt((new URLSearchParams(location.search)).get('h'), 10) || 844;
     var f = document.getElementById('f');
+    var phone = document.querySelector('.phone');
+    phone.style.width = w + 'px';
+    phone.style.height = h + 'px';
+    f.style.width = w + 'px';
+    f.style.height = h + 'px';
     f.src = l + '/index.html' + (t ? '?v=' + encodeURIComponent(t) : '');
     // hide scrollbars inside the phone frame so the layout uses the full 390px
     f.addEventListener('load', function () {

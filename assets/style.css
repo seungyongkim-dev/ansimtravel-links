@@ -58,6 +58,21 @@ body[data-lang="en"] {
   --feat-b: #FFFFFF;
   --shadow: 0 6px 18px rgba(24, 44, 92, .07);
 }
+body[data-lang="es"] {
+  --bg: #FCF9F3;
+  --bg2: #F1E9DC;
+  --card: #FFFFFF;
+  --ink: #1B2422;
+  --muted: #66736E;
+  --line: #E8E0D2;
+  --accent: #0E6E77;
+  --accent-ink: #0A545B;
+  --accent-soft: #E2EFEF;
+  --chip: #EDE6D9;
+  --feat-a: #EAF3F2;
+  --feat-b: #FFFFFF;
+  --shadow: 0 6px 18px rgba(14, 78, 80, .07);
+}
 body[data-lang="ar"] {
   --bg: #0B0F0D;
   --bg2: #101714;
@@ -199,6 +214,9 @@ body[data-lang="ar"] .eyebrow { letter-spacing: .08em; }
   color: var(--accent);
   box-shadow: 0 1px 4px rgba(0, 0, 0, .12);
 }
+
+.langbar.five { max-width: 100%; }
+.langbar.five a { font-size: 11.5px; padding: 0 2px; }
 
 .socials { display: flex; gap: 10px; justify-content: center; margin-bottom: 2px; }
 .socials a {
