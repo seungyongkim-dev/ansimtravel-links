@@ -36,7 +36,7 @@
 
   /* ---- item icons -------------------------------------------------------- */
   var ICON = {
-    'st-seoul': '🏨', 'kl-courtyard': '🏨', 'kl-grandjosun': '🏨', 'kl-signiel': '🏨', 'kl-fourseasons': '🏨',
+    'st-seoul': '🏨', 'st-grandjosun': '🏨', 'kl-courtyard': '🏨', 'kl-signiel': '🏨', 'kl-fourseasons': '🏨',
     'kl-banyan': '🌿', 'kl-parkhyatt': '🏨', 'kl-shilla': '🏨',
     'kl-arex': '🚅', 'kl-korea-rail': '🚄', 'kl-tmoney': '🚇', 'kiwitaxi': '🚕', 'kiwitaxi-ar': '🚘',
     'airalo': '📱', 'airalo-ar': '📱',
