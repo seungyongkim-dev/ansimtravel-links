@@ -94,8 +94,8 @@ body[data-lang="ar"] .cd-facts dd { line-height: 1.8; }
 .cd-hotel .cta {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 8px 11px;
+  gap: 5px;
+  padding: 8px 10px;
   border-radius: 999px;
   background: var(--accent);
   color: #fff;
@@ -126,9 +126,4 @@ body[data-lang="ar"] .cd-hotel .cta .pchip { color: #0B0F0D; background: rgba(0,
 @media (max-width: 374px) {
   .cd-hotel { grid-template-columns: 1fr; }
   .cd-hotel .cta { justify-self: start; }
-}
-body[data-lang="ar"] .cd-hotel { grid-template-columns: 1fr auto; }
-@media (max-width: 399px) {
-  body[data-lang="ar"] .cd-hotel { grid-template-columns: 1fr; }
-  body[data-lang="ar"] .cd-hotel .cta { justify-self: start; }
 }
