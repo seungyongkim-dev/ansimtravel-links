@@ -11,6 +11,7 @@
 ```
 index.html          언어 선택(루트)
 jp/index.html       일본어 (アンシムの韓国旅ガイド)
+jp/countdown/index.html  일본어 특집 — 2027 잠실 카운트다운 가이드 (Stay22 호텔 4곳)
 tw/index.html       번체중문 (安心旅遊 Ansim Travel)
 en/index.html       영어 (Ansim Travel Korea)
 es/index.html       스페인어 (Ansim Travel Corea) — 중남미·스페인 중립 스페인어
@@ -28,6 +29,21 @@ assets/favicon.svg
 ```
 
 상단 이미지는 채널 공식 배너 아트(`downloads/ansimtravel_winter_spa_tw/banner_bg_raw.png`, 텍스트 없는 원본)를 잘라 언어별로 색보정한 것입니다. 디자인을 바꿀 때는 `assets/hero-<언어>.jpg`만 교체하면 됩니다. HTML 은 `assets/style.css?v=N` 처럼 버전 쿼리를 달고 있으니 **CSS 를 고치면 N 을 올려 주세요**(GitHub Pages 캐시 10분).
+
+## /jp/countdown/ — 잠실 새해 카운트다운 특집
+
+2026-12-31 석촌호수 동호 수변무대 카운트다운 + 롯데월드타워 불꽃쇼 안내와 잠실·송파 호텔 4곳의 Stay22 링크를 담은 일본어 정적 페이지입니다. 허브 `/jp/` 상단 「🎆 年末カウントダウン特集」 카드에서 들어갑니다.
+
+| 호텔 | Stay22 링크 |
+| --- | --- |
+| 시그니엘 서울 | `https://go.stay22.com/ansimtravel/hrM1-CLqf-` |
+| 롯데호텔 월드 | `https://go.stay22.com/ansimtravel/9pWkGxNSOg` |
+| 소피텔 앰배서더 서울 | `https://booking.stay22.com/ansimtravel/MHoXvjyyK-` |
+| 서울 올림픽파크텔 | `https://go.stay22.com/ansimtravel/bqtvmSVnHM` |
+
+- 링크는 Stay22(`AID ansimtravel`, 캠페인 `countdown_jp`)에서 2026-12-08 생성했습니다. `go.`는 Stay22가 독자 국가·기기별로 OTA를 고르는 링크, `booking.`은 Booking.com 고정 링크입니다.
+- 행사 정보는 송파구 12월 문화캘린더(2026-11-26)와 마이데일리(2026-12-07)만 근거로 썼고, 확정되지 않은 연출·교통 정보는 「予定・調整中」으로 표시했습니다. **날짜·시간·가격을 새로 쓰지 말고 공식 발표로만 갱신하세요.**
+- 페이지에는 호텔 가격을 싣지 않습니다(예약 사이트에서 확인 안내).
 
 ## 링크를 추가·수정할 때
 
