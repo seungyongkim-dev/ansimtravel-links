@@ -1,0 +1,134 @@
+/* =========================================================================
+   Countdown feature pages — /{lang}/countdown/   (2026-12)
+   Uses the palette variables defined per channel in style.css
+   (--bg --card --ink --muted --line --accent ...).
+   Every spacing/border is a logical property so the RTL (Arabic) page
+   mirrors without a second stylesheet.
+   ========================================================================= */
+
+.muted { color: var(--muted); }
+
+.cd-crumb { margin: 0 0 12px; font-size: 11.5px; color: var(--muted); }
+.cd-crumb a { text-decoration: underline; }
+
+.cd-hero h1 { font-size: 21px; line-height: 1.32; }
+.cd-lead {
+  margin: 0 auto 16px;
+  max-width: 360px;
+  font-size: 12.5px;
+  line-height: 1.62;
+  color: var(--muted);
+}
+body[data-lang="ar"] .cd-hero h1 { font-size: 20px; line-height: 1.45; }
+body[data-lang="ar"] .cd-lead { line-height: 1.75; }
+
+/* ---- section cards ------------------------------------------------------- */
+.cd-card {
+  margin-top: 14px;
+  padding: 16px 15px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.cd-card h2 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .01em;
+  line-height: 1.4;
+}
+body[data-lang="ar"] .cd-card h2 { letter-spacing: 0; }
+.cd-card p { margin: 0 0 9px; font-size: 12.5px; line-height: 1.65; }
+.cd-card p:last-child { margin-bottom: 0; }
+.cd-card ul { margin: 0; padding-inline-start: 18px; }
+.cd-card li { font-size: 12.5px; line-height: 1.65; margin-bottom: 7px; }
+.cd-card li:last-child { margin-bottom: 0; }
+.cd-card li b { font-weight: 700; }
+body[data-lang="ar"] .cd-card p,
+body[data-lang="ar"] .cd-card li { line-height: 1.8; }
+
+/* ---- fact table ---------------------------------------------------------- */
+.cd-facts { margin: 0; display: grid; gap: 10px; }
+.cd-facts > div { display: grid; grid-template-columns: 64px 1fr; gap: 10px; align-items: start; }
+.cd-facts dt { font-size: 11.5px; font-weight: 700; color: var(--accent); padding-top: 2px; line-height: 1.4; }
+.cd-facts dd { margin: 0; font-size: 12.5px; line-height: 1.6; }
+.cd-facts dd b { font-weight: 700; }
+body[data-lang="ar"] .cd-facts > div { grid-template-columns: 74px 1fr; }
+body[data-lang="ar"] .cd-facts dd { line-height: 1.8; }
+
+/* ---- badges -------------------------------------------------------------- */
+.cd-tag {
+  display: inline-block;
+  margin-inline-start: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.5;
+  vertical-align: 1px;
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+/* ---- hotel rows ---------------------------------------------------------- */
+.cd-hotels { display: grid; gap: 9px; margin-top: 10px; }
+.cd-hotel {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--tap);
+  padding: 12px 13px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  transition: transform .15s ease;
+}
+.cd-hotel:active { transform: scale(.99); }
+.cd-hotel .tx { min-width: 0; }
+.cd-hotel .tx b { display: block; font-size: 13.5px; font-weight: 700; line-height: 1.35; }
+.cd-hotel .tx i { display: block; margin-top: 2px; font-style: normal; font-size: 11.5px; line-height: 1.4; color: var(--muted); }
+.cd-hotel .cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 11px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.cd-hotel .cta .pchip {
+  color: #fff;
+  background: rgba(255, 255, 255, .18);
+  border-color: transparent;
+  padding: 2px 6px;
+  font-size: 9.5px;
+}
+/* gold accent on the Arabic channel needs dark ink on the button */
+body[data-lang="ar"] .cd-hotel .cta { color: #0B0F0D; }
+body[data-lang="ar"] .cd-hotel .cta .pchip { color: #0B0F0D; background: rgba(0, 0, 0, .16); }
+
+/* ---- sources ------------------------------------------------------------- */
+.cd-src { margin-top: 24px; }
+.cd-src h2 { font-size: 12px; font-weight: 800; color: var(--accent); margin: 0; }
+.cd-src ul { margin: 8px 0 0; padding-inline-start: 18px; }
+.cd-src li { font-size: 11.5px; line-height: 1.6; color: var(--muted); margin-bottom: 5px; word-break: break-word; }
+.cd-src a { text-decoration: underline; }
+
+/* ---- narrow phones: stack the hotel button under the name ---------------- */
+@media (max-width: 374px) {
+  .cd-hotel { grid-template-columns: 1fr; }
+  .cd-hotel .cta { justify-self: start; }
+}
+body[data-lang="ar"] .cd-hotel { grid-template-columns: 1fr auto; }
+@media (max-width: 399px) {
+  body[data-lang="ar"] .cd-hotel { grid-template-columns: 1fr; }
+  body[data-lang="ar"] .cd-hotel .cta { justify-self: start; }
+}

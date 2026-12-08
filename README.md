@@ -12,6 +12,10 @@
 index.html          언어 선택(루트)
 jp/index.html       일본어 (アンシムの韓国旅ガイド)
 jp/countdown/index.html  일본어 특집 — 2027 잠실 카운트다운 가이드 (Stay22 호텔 4곳)
+tw/countdown/index.html  번체중문 특집 (같은 내용·같은 호텔 4곳)
+en/countdown/index.html  영어 특집
+es/countdown/index.html  스페인어 특집
+ar/countdown/index.html  아랍어 특집 — dir="rtl"
 tw/index.html       번체중문 (安心旅遊 Ansim Travel)
 en/index.html       영어 (Ansim Travel Korea)
 es/index.html       스페인어 (Ansim Travel Corea) — 중남미·스페인 중립 스페인어
@@ -20,6 +24,7 @@ preview.html        390×844 폰 프레임 미리보기 (?l=jp|tw|en|es|ar&t=캐
 assets/data.js      ★ 링크 데이터 (단일 소스)
 assets/app.js       렌더링·탭·아코디언·RTL 처리
 assets/style.css    디자인(채널별 팔레트)
+assets/countdown.css  카운트다운 특집 페이지 공용 카드 스타일(논리 프로퍼티 → RTL 대응)
 assets/hero-*.jpg   상단 히어로 배너 (채널 공식 일러스트, 언어별 색보정 780×320)
                     — hero-es.jpg 는 공식 아트가 없어 hero-en.jpg 를 스페인 톤(골든 하이라이트·틸 섀도)으로 색보정한 것
 assets/avatar.jpg   채널 프로필 아바타
@@ -30,9 +35,13 @@ assets/favicon.svg
 
 상단 이미지는 채널 공식 배너 아트(`downloads/ansimtravel_winter_spa_tw/banner_bg_raw.png`, 텍스트 없는 원본)를 잘라 언어별로 색보정한 것입니다. 디자인을 바꿀 때는 `assets/hero-<언어>.jpg`만 교체하면 됩니다. HTML 은 `assets/style.css?v=N` 처럼 버전 쿼리를 달고 있으니 **CSS 를 고치면 N 을 올려 주세요**(GitHub Pages 캐시 10분).
 
-## /jp/countdown/ — 잠실 새해 카운트다운 특집
+## /{jp,tw,en,es,ar}/countdown/ — 잠실 새해 카운트다운 특집 (5개 언어)
 
-2026-12-31 석촌호수 동호 수변무대 카운트다운 + 롯데월드타워 불꽃쇼 안내와 잠실·송파 호텔 4곳의 Stay22 링크를 담은 일본어 정적 페이지입니다. 허브 `/jp/` 상단 「🎆 年末カウントダウン特集」 카드에서 들어갑니다.
+2026-12-31 석촌호수 동호 수변무대 카운트다운 + 롯데월드타워 불꽃쇼 안내와 잠실·송파 호텔 4곳의 Stay22 링크를 담은 정적 페이지입니다. 일본어판이 원본이고 2026-12-08에 대만·영어·스페인어·아랍어판을 같은 사실관계·레이아웃으로 추가했습니다. 각 허브(`/tw/`, `/en/`, `/es/`, `/ar/`) 상단 「🎆 …」 특집 카드에서 들어갑니다.
+
+- 4개 언어판은 `assets/countdown.css`(논리 프로퍼티)를 공유하고, 아랍어판은 `dir="rtl"`로 그대로 뒤집힙니다. 금색 액센트 위 버튼 글자색만 어두운 색으로 덮었습니다.
+- 페이지 상단 언어 바는 같은 특집의 다른 언어판(`/xx/countdown/`)으로 바로 이동하고, 하단 링크는 허브로 돌아갑니다.
+- 카운트다운 페이지를 고칠 때는 **5개 언어를 같이** 고치세요(사실관계는 일본어판이 기준).
 
 | 호텔 | Stay22 링크 |
 | --- | --- |
@@ -41,7 +50,7 @@ assets/favicon.svg
 | 소피텔 앰배서더 서울 | `https://booking.stay22.com/ansimtravel/MHoXvjyyK-` |
 | 서울 올림픽파크텔 | `https://go.stay22.com/ansimtravel/bqtvmSVnHM` |
 
-- 링크는 Stay22(`AID ansimtravel`, 캠페인 `countdown_jp`)에서 2026-12-08 생성했습니다. `go.`는 Stay22가 독자 국가·기기별로 OTA를 고르는 링크, `booking.`은 Booking.com 고정 링크입니다.
+- 링크는 Stay22(`AID ansimtravel`, 캠페인 `countdown_jp`)에서 2026-12-08 생성했고, 4개 언어판도 **같은 4개 링크를 그대로** 씁니다(새 링크를 만들지 마세요). `go.`는 Stay22가 독자 국가·기기별로 OTA를 고르는 링크, `booking.`은 Booking.com 고정 링크입니다.
 - 행사 정보는 송파구 12월 문화캘린더(2026-11-26)와 마이데일리(2026-12-07)만 근거로 썼고, 확정되지 않은 연출·교통 정보는 「予定・調整中」으로 표시했습니다. **날짜·시간·가격을 새로 쓰지 말고 공식 발표로만 갱신하세요.**
 - 페이지에는 호텔 가격을 싣지 않습니다(예약 사이트에서 확인 안내).
 
