@@ -109,7 +109,8 @@ window.ANSIM = {
           key: 'hotel', icon: '🏨', label: 'ホテル・宿', items: [
             { id: 'st-seoul', t: 'ソウル ホテル料金比較', s: 'Booking.com・Agoda・Expedia', u: 'https://go.stay22.com/ansimtravel/t4bhlUcy3N' },
             { id: 'kl-courtyard', t: 'マゴク コートヤード・バイ・マリオット', s: 'ソウル植物園のすぐ隣', u: 'https://www.klook.com/ja/hotels/detail/245671-courtyard-by-marriott-seoul-botanic-park/?aid=144469' },
-            { id: 'st-grandjosun', t: 'グランド ジョソン ブサン', s: '海雲台ビーチ・オーシャンビュー', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' }
+            { id: 'st-grandjosun', t: 'グランド ジョソン ブサン', s: '海雲台ビーチ・オーシャンビュー', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
+            { id: 'st-annex', t: '済州 ディアネックス', s: 'アラゴナイト温泉・全面ガラスのプール', u: 'https://trip.stay22.com/ansimtravel/TaR5UEaTqT' }
           ]
         },
         {
