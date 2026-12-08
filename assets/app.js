@@ -20,7 +20,7 @@
     [/creatrip\.com/, 'Creatrip'],
     [/airalo\.tpk\.ro/, 'Airalo'],
     [/kiwitaxi\.tpk\.ro/, 'Kiwitaxi'],
-    [/go\.stay22\.com/, 'Stay22'],
+    [/stay22\.com/, 'Stay22'],
     [/go\.bounce\.com/, 'Bounce'],
     [/radicalstorage\.tpk\.ro/, 'Radical Storage'],
     [/[?&]p=8919\b/, 'Welcome Pickups'],
