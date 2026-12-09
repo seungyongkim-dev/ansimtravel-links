@@ -174,7 +174,7 @@ window.ANSIM = {
           key: 'hotel', icon: '🏨', label: '住宿', items: [
             { id: 'st-seoul', t: '首爾住宿比價', s: 'Booking.com・Agoda・Expedia', u: 'https://go.stay22.com/ansimtravel/YnvzDPzmy3' },
             { id: 'st-grandjosun', t: '釜山朝昕經典飯店', s: '海雲台海灘・海景客房', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
-            { id: 'st-annex', t: '濟州 The Annex 飯店', s: '溫泉・全玻璃景觀泳池', u: 'https://trip.stay22.com/ansimtravel/TaR5UEaTqT' }
+            { id: 'st-annex', t: '濟州 The Annex 飯店', s: '溫泉・全玻璃景觀泳池', u: 'https://trip.stay22.com/ansimtravel/yKlKsvgYxd' }
           ]
         },
         {
@@ -233,7 +233,7 @@ window.ANSIM = {
           key: 'hotel', icon: '🏨', label: 'Hotels', items: [
             { id: 'st-seoul', t: 'Seoul hotels — compare prices', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/xRSHJZse8p' },
             { id: 'st-grandjosun', t: 'Grand Josun Busan', s: 'Haeundae Beach · ocean view', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
-            { id: 'st-annex', t: 'The Annex Jeju', s: 'Hot spring · glass-walled pool', u: 'https://trip.stay22.com/ansimtravel/TaR5UEaTqT' }
+            { id: 'st-annex', t: 'The Annex Jeju', s: 'Hot spring · glass-walled pool', u: 'https://trip.stay22.com/ansimtravel/qQ9eqVo8-5' }
           ]
         },
         {
@@ -286,7 +286,7 @@ window.ANSIM = {
           key: 'hotel', icon: '🏨', label: 'Hoteles', items: [
             { id: 'st-seoul', t: 'Hoteles en Seúl — compara precios', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/xRSHJZse8p' },
             { id: 'st-grandjosun', t: 'Grand Josun Busan', s: 'Playa de Haeundae, vistas al mar', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
-            { id: 'st-annex', t: 'The Annex Jeju', s: 'Aguas termales · piscina de cristal', u: 'https://trip.stay22.com/ansimtravel/TaR5UEaTqT' }
+            { id: 'st-annex', t: 'The Annex Jeju', s: 'Aguas termales · piscina de cristal', u: 'https://trip.stay22.com/ansimtravel/QArxZcZpX9' }
           ]
         },
         {
@@ -343,7 +343,7 @@ window.ANSIM = {
             { id: 'kl-parkhyatt', t: 'بارك حياة سيول — فندق في كانغنام', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=Park+Hyatt+Seoul&aid=144469' },
             { id: 'kl-shilla', t: 'فندق شيلا سيول — الفخامة الكلاسيكية', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=The+Shilla+Seoul&aid=144469' },
             { id: 'st-grandjosun', t: 'غراند جوسون بوسان', s: 'شاطئ هايونداي · إطلالات بحرية', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
-            { id: 'st-annex', t: 'ذا أنيكس جيجو', s: 'ينابيع ساخنة · مسبح بجدران زجاجية', u: 'https://trip.stay22.com/ansimtravel/TaR5UEaTqT' }
+            { id: 'st-annex', t: 'ذا أنيكس جيجو', s: 'ينابيع ساخنة · مسبح بجدران زجاجية', u: 'https://trip.stay22.com/ansimtravel/q4zJfWdrH2' }
           ]
         },
         {
