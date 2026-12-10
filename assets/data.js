@@ -98,8 +98,9 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_jp/' },
         { k: 'blog', u: 'https://ameblo.jp/ansimtravel-jp' }
       ],
-      featured: ['kk-songdo', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['jp-winter', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
+        'jp-winter': '5か所すべて無料・12月カレンダー',
         'kk-songdo': '釜山・冬の海を空中散歩',
         'kl-busanpass': '30以上の観光地が無料',
         'kl-lotte-market': '12月限定・無料入場'
@@ -124,6 +125,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'ソウル', items: [
+            { id: 'jp-winter', t: '2026 ソウル・ウィンター・フェスティバル', s: '12.11〜1.31・5か所の行き方・時間まとめ', u: 'https://ansimtravel.pages.dev/jp/winter/' },
             { id: 'kl-lotte-market', t: 'ロッテタウン クリスマスマーケット', s: '無料入場・日本語', u: 'https://www.klook.com/ja/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'ロッテワールド＋マーケット優先入場', s: '41,000ウォン', u: 'https://www.klook.com/ja/activity/251-lotte-world-seoul/?aid=144469' },
             { id: 'kl-hyundai', t: 'ザ・現代ソウル クリスマスビレッジ', s: '外国人予約', u: 'https://www.klook.com/ja/activity/182181-fast-track-the-hyundai-seoul-christmas-market-ticket/?aid=144469' },
