@@ -164,8 +164,9 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_tw/' },
         { k: 'blog', u: 'https://ansimtravel.pixnet.net/blog' }
       ],
-      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
+      featured: ['tw-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
+        'tw-winter': '5 個地點全部免費・12 月行事曆',
         'kl-skycapsule': '青沙浦海岸列車・海景第一排',
         'kl-busanpass': '30 多個景點免費玩',
         'kl-lotte-market': '12 月限定・免費入場',
@@ -189,6 +190,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: '首爾', items: [
+            { id: 'tw-winter', t: '2026 首爾冬季慶典 5 個地點', s: '12.11〜1.31・時間・地鐵出口整理', u: 'https://ansimtravel.pages.dev/tw/winter/' },
             { id: 'kl-lotte-market', t: '樂天城聖誕市集 免費入場券', s: '需預約', u: 'https://www.klook.com/zh-TW/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: '樂天世界＋聖誕市集快速通關', s: '₩41,000', u: 'https://www.klook.com/zh-TW/activity/251-lotte-world-seoul/?aid=144469' },
             { id: 'kl-hyundai', t: '首爾現代百貨 聖誕村', s: '外國人門票預約', u: 'https://www.klook.com/zh-TW/activity/182181-fast-track-the-hyundai-seoul-christmas-market-ticket/?aid=144469' },
@@ -223,8 +225,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_en' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_en/' }
       ],
-      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
+      featured: ['en-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
+        'en-winter': 'All five free · December calendar',
         'kl-skycapsule': 'Haeundae Blueline Park, Busan',
         'kl-busanpass': '30+ attractions, one pass',
         'kl-lotte-market': 'December only, free entry',
@@ -248,6 +251,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'Seoul', items: [
+            { id: 'en-winter', t: '2026 Seoul Winter Festival — 5 free light spots', s: '12.11–1.31 · hours & subway exits', u: 'https://ansimtravel.pages.dev/en/winter/' },
             { id: 'kl-lotte-market', t: 'Lotte Town Christmas Market', s: 'Free timed-entry ticket', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'Lotte World + market fast pass', s: '₩41,000', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
             { id: 'kl-hanriver', t: 'Han River E-land cruise tickets', s: '', u: 'https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=144469' },
@@ -276,8 +280,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_es' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_es/' }
       ],
-      featured: ['kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
+      featured: ['es-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
+        'es-winter': 'Los cinco gratis · calendario de diciembre',
         'kl-skycapsule': 'Haeundae Blueline Park, Busan',
         'kl-busanpass': 'Más de 30 atracciones con un pase',
         'kl-lotte-market': 'Solo en diciembre, entrada gratis',
@@ -301,6 +306,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'Seúl', items: [
+            { id: 'es-winter', t: 'Festival de Invierno de Seúl 2026 — 5 lugares gratis', s: '12.11–1.31 · horarios y salidas de metro', u: 'https://ansimtravel.pages.dev/es/winter/' },
             { id: 'kl-lotte-market', t: 'Mercado navideño de Lotte Town', s: 'Entrada gratuita con hora reservada', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'Lotte World + pase rápido del mercado', s: '₩41,000', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
             { id: 'kl-hanriver', t: 'Crucero por el río Han (E-land)', s: '', u: 'https://www.klook.com/en-US/activity/6874-eland-han-river-cruise-seoul/?aid=144469' },
@@ -329,8 +335,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_ar' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_ar/' }
       ],
-      featured: ['kl-signiel', 'kl-lotte-market', 'kk-yacht'],
+      featured: ['ar-winter', 'kl-signiel', 'kl-lotte-market', 'kk-yacht'],
       featuredSub: {
+        'ar-winter': 'الخمسة مجانية · تقويم ديسمبر',
         'kl-signiel': 'إطلالة برج لوتي — الحجز بالإنجليزية',
         'kl-lotte-market': 'ديسمبر فقط — دخول مجاني',
         'kk-yacht': 'من 24,000 وون'
@@ -361,6 +368,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'سيول', items: [
+            { id: 'ar-winter', t: 'مهرجان سيول الشتوي 2026 — خمسة أماكن مجانية', s: '12.11–1.31 · المواعيد ومخارج المترو', u: 'https://ansimtravel.pages.dev/ar/winter/' },
             { id: 'kl-lotte-market', t: 'سوق كريسماس لوتي تاون 2026', s: 'تذكرة دخول مجانية', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'لوتي وورلد + أولوية دخول السوق', s: '41,000 وون', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
             { id: 'kl-temple', t: 'عشاء خاص: مطبخ المعبد الحاصل على ميشلان', s: 'بلا لحم ولا كحول', u: 'https://www.klook.com/en-AE/activity/214126-seoul-private-premium-buddhist-temple-journey-michelin-dining/?aid=144469' },
