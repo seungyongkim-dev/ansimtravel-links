@@ -25,7 +25,8 @@
     [/radicalstorage\.tpk\.ro/, 'Radical Storage'],
     [/[?&]p=8919\b/, 'Welcome Pickups'],
     [/[?&]p=4439\b/, 'GetTransfer'],
-    [/tp\.media/, 'Travelpayouts']
+    [/tp\.media/, 'Travelpayouts'],
+    [/(?:jdoqocy|kqzyfj|tkqlhce)\.com|(?:dpbolvw|anrdoezrs)\.net/, 'Trip.com']
   ];
   function partnerName(u) {
     for (var i = 0; i < PARTNERS.length; i++) {
@@ -48,7 +49,13 @@
     'kl-busanpass': '🎟️', 'kk-koreapass': '🎫',
     'bounce': '🧳', 'radical': '🧳',
     'kl-escort': '🛂', 'kl-muslim': '🚐', 'kl-temple': '🍽️',
-    'tp-welcome': '🛬', 'tp-gettransfer': '🚙'
+    'tp-welcome': '🛬', 'tp-gettransfer': '🚙',
+    'jp-tripcom-hotel': '🏨', 'tw-tripcom-hotel': '🏨', 'en-tripcom-hotel': '🏨',
+    'es-tripcom-hotel': '🏨', 'ar-tripcom-hotel': '🏨',
+    'jp-tripcom-airport': '🚘', 'tw-tripcom-airport': '🚘', 'en-tripcom-airport': '🚘',
+    'es-tripcom-airport': '🚘', 'ar-tripcom-airport': '🚘',
+    'jp-tripcom-tour': '🎟️', 'tw-tripcom-tour': '🎟️', 'en-tripcom-tour': '🎟️',
+    'es-tripcom-tour': '🎟️', 'ar-tripcom-tour': '🎟️'
   };
 
   /* ---- index every item once -------------------------------------------- */
