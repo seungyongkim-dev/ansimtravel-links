@@ -108,6 +108,7 @@ window.ANSIM = {
       sections: [
         {
           key: 'hotel', icon: '🏨', label: 'ホテル・宿', items: [
+            { id: 'jp-tripcom-hotel', t: 'Trip.com ソウルホテル', s: '日本語で予約・無料キャンセル多数', u: 'https://www.jdoqocy.com/click-101935041-15735051?sid=jp-hotel&url=https%3A%2F%2Fjp.trip.com%2Fhotels%2Flist%3Fcity%3D274' },
             { id: 'st-seoul', t: 'ソウル ホテル料金比較', s: 'Booking.com・Agoda・Expedia', u: 'https://go.stay22.com/ansimtravel/t4bhlUcy3N' },
             { id: 'kl-courtyard', t: 'マゴク コートヤード・バイ・マリオット', s: 'ソウル植物園のすぐ隣', u: 'https://www.klook.com/ja/hotels/detail/245671-courtyard-by-marriott-seoul-botanic-park/?aid=144469' },
             { id: 'st-grandjosun', t: 'グランド ジョソン ブサン', s: '海雲台ビーチ・オーシャンビュー', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
@@ -120,11 +121,13 @@ window.ANSIM = {
             { id: 'kl-korea-rail', t: 'KTX・韓国鉄道 乗車券', s: 'ソウル↔プサン 2.5時間・3ヶ月前予約', u: 'https://www.klook.com/ja/korea-rail/?aid=144469' },
             { id: 'kl-tmoney', t: 'T-moneyカード（空港受取）', s: '10,000ウォン入り', u: 'https://www.klook.com/ja/activity/18054-klook-t-money-card-seoul/?aid=144469' },
             { id: 'kiwitaxi', t: '仁川空港→ソウル 貸切送迎', s: '英語ドライバー・定額', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'jp-tripcom-airport', t: 'Trip.com 仁川空港⇄ソウル 送迎', s: '定額・フライト遅延でも無料待機', u: 'https://www.dpbolvw.net/click-101935041-15735051?sid=jp-airport&url=https%3A%2F%2Fjp.trip.com%2Fairport-transfers%2Fairport-icn%2F' },
             { id: 'airalo', t: '韓国eSIM', s: '日本語プラン一覧', u: 'https://airalo.tpk.ro/Ol6P3IiW' }
           ]
         },
         {
           key: 'seoul', icon: '🏙️', label: 'ソウル', items: [
+            { id: 'jp-tripcom-tour', t: 'Trip.com ソウル ツアー・チケット', s: '日本語で予約・当日QR入場', u: 'https://www.kqzyfj.com/click-101935041-15735051?sid=jp-tour&url=https%3A%2F%2Fjp.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'jp-winter', t: '2026 ソウル・ウィンター・フェスティバル', s: '12.11〜1.31・5か所の行き方・時間まとめ', u: 'https://ansimtravel.pages.dev/jp/winter/' },
             { id: 'kl-lotte-market', t: 'ロッテタウン クリスマスマーケット', s: '無料入場・日本語', u: 'https://www.klook.com/ja/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'ロッテワールド＋マーケット優先入場', s: '41,000ウォン', u: 'https://www.klook.com/ja/activity/251-lotte-world-seoul/?aid=144469' },
@@ -175,6 +178,7 @@ window.ANSIM = {
       sections: [
         {
           key: 'hotel', icon: '🏨', label: '住宿', items: [
+            { id: 'tw-tripcom-hotel', t: 'Trip.com 首爾飯店', s: '中文介面・免費取消選項多', u: 'https://www.anrdoezrs.net/click-101947022-15735051?sid=tw-hotel&url=https%3A%2F%2Ftw.trip.com%2Fhotels%2Flist%3Fcity%3D274' },
             { id: 'st-seoul', t: '首爾住宿比價', s: 'Booking.com・Agoda・Expedia', u: 'https://go.stay22.com/ansimtravel/YnvzDPzmy3' },
             { id: 'st-grandjosun', t: '釜山朝昕經典飯店', s: '海雲台海灘・海景客房', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
             { id: 'st-annex', t: '濟州 The Annex 飯店', s: '溫泉・全玻璃景觀泳池', u: 'https://trip.stay22.com/ansimtravel/yKlKsvgYxd' }
@@ -185,11 +189,13 @@ window.ANSIM = {
             { id: 'kl-arex', t: 'AREX 機場快線 優惠票', s: '仁川機場↔首爾站 43 分', u: 'https://www.klook.com/zh-TW/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=144469' },
             { id: 'kl-korea-rail', t: 'KTX 韓國鐵路車票（首爾↔釜山）', s: '韓國鐵道公社官方合作夥伴・提前3個月', u: 'https://www.klook.com/zh-TW/korea-rail/?aid=144469' },
             { id: 'kiwitaxi', t: '仁川機場→首爾 專車接送', s: '英文司機・固定價', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'tw-tripcom-airport', t: 'Trip.com 仁川機場⇄首爾 接送', s: '固定價・航班延誤免費等候', u: 'https://www.anrdoezrs.net/click-101947022-15735051?sid=tw-airport&url=https%3A%2F%2Ftw.trip.com%2Fairport-transfers%2Fairport-icn%2F' },
             { id: 'airalo', t: '韓國 eSIM', s: '繁體中文方案', u: 'https://airalo.tpk.ro/f3zXXsqz' }
           ]
         },
         {
           key: 'seoul', icon: '🏙️', label: '首爾', items: [
+            { id: 'tw-tripcom-tour', t: 'Trip.com 首爾 行程・門票', s: '中文預訂・當日 QR 入場', u: 'https://www.jdoqocy.com/click-101947022-15735051?sid=tw-tour&url=https%3A%2F%2Ftw.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'tw-winter', t: '2026 首爾冬季慶典 5 個地點', s: '12.11〜1.31・時間・地鐵出口整理', u: 'https://ansimtravel.pages.dev/tw/winter/' },
             { id: 'kl-lotte-market', t: '樂天城聖誕市集 免費入場券', s: '需預約', u: 'https://www.klook.com/zh-TW/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: '樂天世界＋聖誕市集快速通關', s: '₩41,000', u: 'https://www.klook.com/zh-TW/activity/251-lotte-world-seoul/?aid=144469' },
@@ -236,6 +242,7 @@ window.ANSIM = {
       sections: [
         {
           key: 'hotel', icon: '🏨', label: 'Hotels', items: [
+            { id: 'en-tripcom-hotel', t: 'Trip.com — Seoul hotels', s: 'Free cancellation on most rooms', u: 'https://www.anrdoezrs.net/click-101947027-15735051?sid=en-hotel&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274%26locale%3Den-XX' },
             { id: 'st-seoul', t: 'Seoul hotels — compare prices', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/xRSHJZse8p' },
             { id: 'st-grandjosun', t: 'Grand Josun Busan', s: 'Haeundae Beach · ocean view', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
             { id: 'st-annex', t: 'The Annex Jeju', s: 'Hot spring · glass-walled pool', u: 'https://trip.stay22.com/ansimtravel/qQ9eqVo8-5' }
@@ -246,11 +253,13 @@ window.ANSIM = {
             { id: 'kl-korea-rail', t: 'KTX tickets — Seoul ↔ Busan', s: 'Official Korail partner · 3 months ahead', u: 'https://www.klook.com/en-US/korea-rail/?aid=144469' },
             { id: 'kl-tmoney', t: 'T-money card — pick up at Incheon Airport', s: '₩10,000 loaded', u: 'https://www.klook.com/en-US/activity/18054-klook-t-money-card-seoul/?aid=144469' },
             { id: 'kiwitaxi', t: 'Incheon Airport → Seoul private transfer', s: 'Fixed fare, English driver', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'en-tripcom-airport', t: 'Trip.com — Incheon ⇄ Seoul transfer', s: 'Fixed price · free wait if your flight is delayed', u: 'https://www.dpbolvw.net/click-101947027-15735051?sid=en-airport&url=https%3A%2F%2Fwww.trip.com%2Fairport-transfers%2Fairport-icn%2F%3Flocale%3Den-XX' },
             { id: 'airalo', t: 'Korea eSIM — ready before you land', s: 'Airalo', u: 'https://airalo.tpk.ro/olLfRpYq' }
           ]
         },
         {
           key: 'seoul', icon: '🏙️', label: 'Seoul', items: [
+            { id: 'en-tripcom-tour', t: 'Trip.com — Seoul tours & tickets', s: 'Book ahead · QR entry on the day', u: 'https://www.dpbolvw.net/click-101947027-15735051?sid=en-tour&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274%26locale%3Den-XX' },
             { id: 'en-winter', t: '2026 Seoul Winter Festival — 5 free light spots', s: '12.11–1.31 · hours & subway exits', u: 'https://ansimtravel.pages.dev/en/winter/' },
             { id: 'kl-lotte-market', t: 'Lotte Town Christmas Market', s: 'Free timed-entry ticket', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'Lotte World + market fast pass', s: '₩41,000', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
@@ -291,6 +300,7 @@ window.ANSIM = {
       sections: [
         {
           key: 'hotel', icon: '🏨', label: 'Hoteles', items: [
+            { id: 'es-tripcom-hotel', t: 'Trip.com — hoteles en Seúl', s: 'Cancelación gratis en muchas habitaciones', u: 'https://www.kqzyfj.com/click-101935041-15735051?sid=es-hotel&url=https%3A%2F%2Fes.trip.com%2Fhotels%2Flist%3Fcity%3D274' },
             { id: 'st-seoul', t: 'Hoteles en Seúl — compara precios', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/xRSHJZse8p' },
             { id: 'st-grandjosun', t: 'Grand Josun Busan', s: 'Playa de Haeundae, vistas al mar', u: 'https://go.stay22.com/ansimtravel/aZoPcwkGem' },
             { id: 'st-annex', t: 'The Annex Jeju', s: 'Aguas termales · piscina de cristal', u: 'https://trip.stay22.com/ansimtravel/QArxZcZpX9' }
@@ -301,11 +311,13 @@ window.ANSIM = {
             { id: 'kl-korea-rail', t: 'Billetes KTX — Seúl ↔ Busan', s: 'Socio oficial de Korail · con 3 meses de antelación', u: 'https://www.klook.com/en-US/korea-rail/?aid=144469' },
             { id: 'kl-tmoney', t: 'Tarjeta T-money — recógela en el aeropuerto de Incheon', s: '₩10,000 cargados', u: 'https://www.klook.com/en-US/activity/18054-klook-t-money-card-seoul/?aid=144469' },
             { id: 'kiwitaxi', t: 'Traslado privado aeropuerto de Incheon → Seúl', s: 'Tarifa fija, conductor que habla inglés', u: 'https://kiwitaxi.tpk.ro/g91wUxiN' },
+            { id: 'es-tripcom-airport', t: 'Trip.com — traslado Incheon ⇄ Seúl', s: 'Precio fijo · espera gratis si el vuelo se retrasa', u: 'https://www.jdoqocy.com/click-101935041-15735051?sid=es-airport&url=https%3A%2F%2Fes.trip.com%2Fairport-transfers%2Fairport-icn%2F' },
             { id: 'airalo', t: 'eSIM de Corea — lista antes de aterrizar', s: 'Datos para Corea, sin SIM física', u: 'https://airalo.tpk.ro/olLfRpYq' }
           ]
         },
         {
           key: 'seoul', icon: '🏙️', label: 'Seúl', items: [
+            { id: 'es-tripcom-tour', t: 'Trip.com — tours y entradas en Seúl', s: 'Reserva con antelación · entrada con QR', u: 'https://www.jdoqocy.com/click-101935041-15735051?sid=es-tour&url=https%3A%2F%2Fes.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'es-winter', t: 'Festival de Invierno de Seúl 2026 — 5 lugares gratis', s: '12.11–1.31 · horarios y salidas de metro', u: 'https://ansimtravel.pages.dev/es/winter/' },
             { id: 'kl-lotte-market', t: 'Mercado navideño de Lotte Town', s: 'Entrada gratuita con hora reservada', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'Lotte World + pase rápido del mercado', s: '₩41,000', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
@@ -345,6 +357,7 @@ window.ANSIM = {
       sections: [
         {
           key: 'hotel', icon: '🏨', label: 'الفنادق', items: [
+            { id: 'ar-tripcom-hotel', t: 'Trip.com — فنادق سيول', s: 'إلغاء مجاني في معظم الغرف', u: 'https://www.tkqlhce.com/click-101947030-15735051?sid=ar-hotel&url=https%3A%2F%2Far.trip.com%2Fhotels%2Flist%3Fcity%3D274' },
             { id: 'st-seoul', t: 'قارِن أسعار فنادق سيول', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/Xz-GgKQnHw' },
             { id: 'kl-signiel', t: 'سيغنيل سيول — فندق في برج لوتي', s: 'الحجز بالإنجليزية', u: 'https://www.klook.com/en-AE/hotels/detail/558233-signiel-seoul/?aid=144469' },
             { id: 'kl-fourseasons', t: 'فورسيزونز سيول — خمس نجوم في وسط المدينة', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=Four+Seasons+Hotel+Seoul&aid=144469' },
@@ -359,6 +372,7 @@ window.ANSIM = {
           key: 'transport', icon: '✈️', label: 'المطار والتنقل', items: [
             { id: 'kl-korea-rail', t: 'تذاكر قطار KTX — سيول ↔ بوسان', s: 'شريك كوريل — الحجز بالإنجليزية', u: 'https://www.klook.com/en-AE/korea-rail/?aid=144469' },
             { id: 'kiwitaxi-ar', t: 'سيارة خاصة من مطار إنتشون إلى سيول', s: 'بريميوم حتى ٦ أشخاص', u: 'https://kiwitaxi.tpk.ro/XRwxKu0v' },
+            { id: 'ar-tripcom-airport', t: 'Trip.com — توصيل مطار إنتشون ⇄ سيول', s: 'سعر ثابت · انتظار مجاني عند تأخر الرحلة', u: 'https://www.kqzyfj.com/click-101947030-15735051?sid=ar-airport&url=https%3A%2F%2Far.trip.com%2Fairport-transfers%2Fairport-icn%2F' },
             { id: 'tp-welcome', t: 'استقبال باسمك في المطار', s: 'Welcome Pickups — سائق يتحدث الإنجليزية', u: 'https://tp.media/r?campaign_id=627&marker=812611&p=8919&sub_id=wp_icn_ar&trs=607502&u=https%253A%252F%252Fwww.welcomepickups.com%252Fseoul%252Fairport-transfer%252F' },
             { id: 'tp-gettransfer', t: 'ليموزين وسيارات فاخرة مع سائق', s: 'GetTransfer — اختر الفئة', u: 'https://tp.media/r?campaign_id=147&marker=812611&p=4439&sub_id=gt_icn_ar&trs=607502&u=https%253A%252F%252Fgettransfer.com%252Fen%252Fdirections%252Fsouthkorea%252Fseoul%252Fairports%252Ficn' },
             { id: 'kl-escort', t: 'مرافقة VIP في مطار إنتشون', s: 'والمسار السريع للمؤهلين فقط', u: 'https://www.klook.com/en-AE/activity/165331-incheon-airport-private-escort-service-fast-track-service/?aid=144469' },
@@ -368,6 +382,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'سيول', items: [
+            { id: 'ar-tripcom-tour', t: 'Trip.com — جولات وتذاكر سيول', s: 'احجز مسبقًا · دخول بـ QR', u: 'https://www.dpbolvw.net/click-101947030-15735051?sid=ar-tour&url=https%3A%2F%2Far.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'ar-winter', t: 'مهرجان سيول الشتوي 2026 — خمسة أماكن مجانية', s: '12.11–1.31 · المواعيد ومخارج المترو', u: 'https://ansimtravel.pages.dev/ar/winter/' },
             { id: 'kl-lotte-market', t: 'سوق كريسماس لوتي تاون 2026', s: 'تذكرة دخول مجانية', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'لوتي وورلد + أولوية دخول السوق', s: '41,000 وون', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
