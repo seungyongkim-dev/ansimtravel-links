@@ -98,8 +98,9 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_jp/' },
         { k: 'blog', u: 'https://ameblo.jp/ansimtravel-jp' }
       ],
-      featured: ['jp-winter', 'kl-lotte-market', 'kk-songdo'],
+      featured: ['jp-hnd-pus-flight', 'jp-winter', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
+        'jp-hnd-pus-flight': '12/18就航・羽田05:00→釜山07:30',
         'jp-winter': '5か所すべて無料・12月カレンダー',
         'kk-songdo': '釜山・冬の海を空中散歩',
         'kl-busanpass': '30以上の観光地が無料',
@@ -117,6 +118,7 @@ window.ANSIM = {
         },
         {
           key: 'transport', icon: '🚇', label: '交通・eSIM', items: [
+            { id: 'jp-hnd-pus-flight', t: '✈️ 羽田→釜山 直行便航空券', s: '12/18就航・毎日1往復（TW274 羽田05:00→釜山07:30）', u: 'https://www.jdoqocy.com/click-101935041-15735051?sid=jp-flight-hnd-pus&url=https%3A%2F%2Fjp.trip.com%2Fflights%2Fairport-hnd-city-pus%2F' },
             { id: 'kl-arex', t: 'AREX 空港直通列車 割引チケット', s: '仁川空港↔ソウル駅 43分', u: 'https://www.klook.com/ja/activity/1163-airport-to-seoul-city-center-arex-train-incheon/?aid=144469' },
             { id: 'kl-korea-rail', t: 'KTX・韓国鉄道 乗車券', s: 'ソウル↔プサン 2.5時間・3ヶ月前予約', u: 'https://www.klook.com/ja/korea-rail/?aid=144469' },
             { id: 'kl-tmoney', t: 'T-moneyカード（空港受取）', s: '10,000ウォン入り', u: 'https://www.klook.com/ja/activity/18054-klook-t-money-card-seoul/?aid=144469' },

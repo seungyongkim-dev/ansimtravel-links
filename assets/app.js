@@ -50,6 +50,7 @@
     'bounce': '🧳', 'radical': '🧳',
     'kl-escort': '🛂', 'kl-muslim': '🚐', 'kl-temple': '🍽️',
     'tp-welcome': '🛬', 'tp-gettransfer': '🚙',
+    'jp-hnd-pus-flight': '✈️',
     'jp-tripcom-hotel': '🏨', 'tw-tripcom-hotel': '🏨', 'en-tripcom-hotel': '🏨',
     'es-tripcom-hotel': '🏨', 'ar-tripcom-hotel': '🏨',
     'jp-tripcom-airport': '🚘', 'tw-tripcom-airport': '🚘', 'en-tripcom-airport': '🚘',
