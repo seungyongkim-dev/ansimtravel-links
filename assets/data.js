@@ -98,8 +98,9 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_jp/' },
         { k: 'blog', u: 'https://ameblo.jp/ansimtravel-jp' }
       ],
-      featured: ['jp-hnd-pus-flight', 'jp-winter', 'kl-lotte-market', 'kk-songdo'],
+      featured: ['cr-seouldal', 'jp-hnd-pus-flight', 'jp-winter', 'kl-lotte-market', 'kk-songdo'],
       featuredSub: {
+        'cr-seouldal': '130m・約15分・夕方の夜景が狙い目',
         'jp-hnd-pus-flight': '12/18就航・羽田05:00→釜山07:30',
         'jp-winter': '5か所すべて無料・12月カレンダー',
         'kk-songdo': '釜山・冬の海を空中散歩',
@@ -129,6 +130,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'ソウル', items: [
+            { id: 'cr-seouldal', t: 'ソウルダル（SEOULDAL）搭乗券', s: '130m・約15分・外国人専用', u: 'https://creatrip.com/ja/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'jp-tripcom-tour', t: 'Trip.com ソウル ツアー・チケット', s: '日本語で予約・当日QR入場', u: 'https://www.kqzyfj.com/click-101935041-15735051?sid=jp-tour&url=https%3A%2F%2Fjp.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'jp-winter', t: '2026 ソウル・ウィンター・フェスティバル', s: '12.11〜1.31・5か所の行き方・時間まとめ', u: 'https://ansimtravel.pages.dev/jp/winter/' },
             { id: 'kl-lotte-market', t: 'ロッテタウン クリスマスマーケット', s: '無料入場・日本語', u: 'https://www.klook.com/ja/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
