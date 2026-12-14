@@ -45,7 +45,7 @@
     'kl-everland': '🐼', 'kl-everland-shuttle': '🚌', 'kl-hanriver': '🚢',
     'cr-hanok': '♨️', 'cr-seolha': '🌿', 'cr-sparex': '♨️', 'cr-hongdae-sauna': '🔥',
     'cr-hanbok': '👘', 'cr-spa15528': '♨️', 'cr-yacht11442': '⛵', 'cr-home': '🛍️',
-    'kl-skycapsule': '🚃', 'kk-yacht': '⛵', 'kk-songdo': '🚡',
+    'kl-skycapsule': '🚃', 'kk-yacht': '⛵', 'kk-songdo': '🚡', 'cr-seouldal': '🎈',
     'kl-busanpass': '🎟️', 'kk-koreapass': '🎫',
     'bounce': '🧳', 'radical': '🧳',
     'kl-escort': '🛂', 'kl-muslim': '🚐', 'kl-temple': '🍽️',
