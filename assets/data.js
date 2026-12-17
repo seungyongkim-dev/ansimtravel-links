@@ -98,8 +98,9 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_jp/' },
         { k: 'blog', u: 'https://ameblo.jp/ansimtravel-jp' }
       ],
-      featured: ['kl-everland', 'cr-seouldal', 'jp-hnd-pus-flight', 'jp-winter', 'kl-lotte-market'],
+      featured: ['jp-seosullagil', 'kl-everland', 'cr-seouldal', 'jp-hnd-pus-flight', 'kl-lotte-market'],
       featuredSub: {
+        'jp-seosullagil': '世界一の街・鍾路3街 石垣カフェと韓屋ランチ',
         'kl-everland': 'ちいかわの10mツリー 12/19開幕・温泉と同日OK',
         'cr-seouldal': '130m・約15分・夕方の夜景が狙い目',
         'jp-hnd-pus-flight': '12/18就航・羽田05:00→釜山07:30',
@@ -131,6 +132,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'ソウル', items: [
+            { id: 'jp-seosullagil', t: '西巡邏道（ソスンラギル）1日コース', s: '世界一の街・鍾路3街／石垣カフェ・韓屋ランチ・宿', u: 'https://ansimtravel.pages.dev/jp/seosullagil/' },
             { id: 'cr-seouldal', t: 'ソウルダル（SEOULDAL）搭乗券', s: '130m・約15分・外国人専用', u: 'https://creatrip.com/ja/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'jp-tripcom-tour', t: 'Trip.com ソウル ツアー・チケット', s: '日本語で予約・当日QR入場', u: 'https://www.kqzyfj.com/click-101935041-15735051?sid=jp-tour&url=https%3A%2F%2Fjp.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'jp-winter', t: '2026 ソウル・ウィンター・フェスティバル', s: '12.11〜1.31・5か所の行き方・時間まとめ', u: 'https://ansimtravel.pages.dev/jp/winter/' },
@@ -161,6 +163,7 @@ window.ANSIM = {
         },
         {
           key: 'luggage', icon: '🧳', label: '荷物預かり', items: [
+            { id: 'jp-bounce-jongno3', t: '鍾路3街駅5番出口の荷物預かり', s: '1日5,200ウォン〜・06:30〜23:30・西巡邏道まで徒歩5分', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
             { id: 'bounce', t: 'スーツケース預かり', s: 'Bounce・事前予約OK', u: 'https://go.bounce.com/DOSISOFTANSIM4758664' },
             { id: 'radical', t: 'ソウルの荷物預かり', s: 'Radical Storage', u: 'https://radicalstorage.tpk.ro/T5tOZWqp' }
           ]
