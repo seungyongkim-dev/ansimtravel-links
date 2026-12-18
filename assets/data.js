@@ -98,8 +98,9 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_jp/' },
         { k: 'blog', u: 'https://ameblo.jp/ansimtravel-jp' }
       ],
-      featured: ['jp-seosullagil', 'kl-everland', 'cr-seouldal', 'jp-hnd-pus-flight', 'kl-lotte-market'],
+      featured: ['jp-shinsegae', 'jp-seosullagil', 'kl-everland', 'cr-seouldal', 'jp-hnd-pus-flight'],
       featuredSub: {
+        'jp-shinsegae': '壁は24時まで・でも撮れるのは21:30以降 宿3選',
         'jp-seosullagil': '世界一の街・鍾路3街 石垣カフェと韓屋ランチ',
         'kl-everland': 'ちいかわの10mツリー 12/19開幕・温泉と同日OK',
         'cr-seouldal': '130m・約15分・夕方の夜景が狙い目',
@@ -132,6 +133,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'ソウル', items: [
+            { id: 'jp-shinsegae', t: '明洞 新世界スクエア 夜コース', s: 'コムタン→壁の撮影→徒歩3〜9分の宿3選', u: 'https://ansimtravel.pages.dev/jp/shinsegae/' },
             { id: 'jp-seosullagil', t: '西巡邏道（ソスンラギル）1日コース', s: '世界一の街・鍾路3街／石垣カフェ・韓屋ランチ・宿', u: 'https://ansimtravel.pages.dev/jp/seosullagil/' },
             { id: 'cr-seouldal', t: 'ソウルダル（SEOULDAL）搭乗券', s: '130m・約15分・外国人専用', u: 'https://creatrip.com/ja/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'jp-tripcom-tour', t: 'Trip.com ソウル ツアー・チケット', s: '日本語で予約・当日QR入場', u: 'https://www.kqzyfj.com/click-101935041-15735051?sid=jp-tour&url=https%3A%2F%2Fjp.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
