@@ -180,8 +180,9 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_tw/' },
         { k: 'blog', u: 'https://ansimtravel.pixnet.net/blog' }
       ],
-      featured: ['cr-seouldal', 'tw-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['tw-shinsegae', 'cr-seouldal', 'tw-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
       featuredSub: {
+        'tw-shinsegae': '外牆亮到24點・好拍是21:30以後 3間住宿',
         'cr-seouldal': '130公尺・約15分・傍晚夜景最值得',
         'tw-winter': '5 個地點全部免費・12 月行事曆',
         'kl-skycapsule': '青沙浦海岸列車・海景第一排',
@@ -209,6 +210,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: '首爾', items: [
+            { id: 'tw-shinsegae', t: '明洞 新世界廣場 夜遊路線', s: '牛骨湯→外牆拍照→走路3〜9分鐘的3間住宿', u: 'https://ansimtravel.pages.dev/tw/shinsegae/' },
             { id: 'cr-seouldal', t: '首爾之月（SEOULDAL）搭乘券', s: '130公尺・約15分・外國人專用票', u: 'https://creatrip.com/zh-TW/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'tw-tripcom-tour', t: 'Trip.com 首爾 行程・門票', s: '中文預訂・當日 QR 入場', u: 'https://www.jdoqocy.com/click-101947022-15735051?sid=tw-tour&url=https%3A%2F%2Ftw.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'tw-winter', t: '2026 首爾冬季慶典 5 個地點', s: '12.11〜1.31・時間・地鐵出口整理', u: 'https://ansimtravel.pages.dev/tw/winter/' },
@@ -246,8 +248,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_en' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_en/' }
       ],
-      featured: ['cr-seouldal', 'en-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['en-shinsegae', 'cr-seouldal', 'en-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
       featuredSub: {
+        'en-shinsegae': 'Wall glows till midnight · shoot after 21:30 · 3 hotels',
         'cr-seouldal': '130 m · 15 min · best at sunset',
         'en-winter': 'All five free · December calendar',
         'kl-skycapsule': 'Haeundae Blueline Park, Busan',
@@ -275,6 +278,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'Seoul', items: [
+            { id: 'en-shinsegae', t: 'Myeongdong — Shinsegae Square night route', s: 'Gomtang → photo spot → 3 hotels, 3–9 min walk', u: 'https://ansimtravel.pages.dev/en/shinsegae/' },
             { id: 'cr-seouldal', t: 'SEOULDAL boarding pass — Yeouido balloon', s: '130 m · 15 min · foreigner-only ticket', u: 'https://creatrip.com/en/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'en-tripcom-tour', t: 'Trip.com — Seoul tours & tickets', s: 'Book ahead · QR entry on the day', u: 'https://www.dpbolvw.net/click-101947027-15735051?sid=en-tour&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274%26locale%3Den-XX' },
             { id: 'en-winter', t: '2026 Seoul Winter Festival — 5 free light spots', s: '12.11–1.31 · hours & subway exits', u: 'https://ansimtravel.pages.dev/en/winter/' },
@@ -306,8 +310,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_es' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_es/' }
       ],
-      featured: ['cr-seouldal', 'es-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['es-shinsegae', 'cr-seouldal', 'es-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
       featuredSub: {
+        'es-shinsegae': 'Fachada hasta medianoche · fotos después de las 21:30 · 3 hoteles',
         'cr-seouldal': '130 m · 15 min · mejor al atardecer',
         'es-winter': 'Los cinco gratis · calendario de diciembre',
         'kl-skycapsule': 'Haeundae Blueline Park, Busan',
@@ -335,6 +340,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'Seúl', items: [
+            { id: 'es-shinsegae', t: 'Myeongdong — ruta nocturna Shinsegae Square', s: 'Gomtang → punto foto → 3 hoteles a 3–9 min', u: 'https://ansimtravel.pages.dev/es/shinsegae/' },
             { id: 'cr-seouldal', t: 'SEOULDAL — globo de Yeouido', s: '130 m · 15 min · entrada para extranjeros', u: 'https://creatrip.com/es/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'es-tripcom-tour', t: 'Trip.com — tours y entradas en Seúl', s: 'Reserva con antelación · entrada con QR', u: 'https://www.jdoqocy.com/click-101935041-15735051?sid=es-tour&url=https%3A%2F%2Fes.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'es-winter', t: 'Festival de Invierno de Seúl 2026 — 5 lugares gratis', s: '12.11–1.31 · horarios y salidas de metro', u: 'https://ansimtravel.pages.dev/es/winter/' },
@@ -366,8 +372,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_ar' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_ar/' }
       ],
-      featured: ['cr-seouldal', 'ar-winter', 'kl-signiel', 'kl-lotte-market', 'kk-yacht'],
+      featured: ['ar-shinsegae', 'cr-seouldal', 'ar-winter', 'kl-signiel', 'kl-lotte-market', 'kk-yacht'],
       featuredSub: {
+        'ar-shinsegae': 'الواجهة حتى منتصف الليل · التصوير بعد 21:30 · 3 فنادق',
         'cr-seouldal': '130 مترًا · 15 دقيقة · الحجز بالإنجليزية',
         'ar-winter': 'الخمسة مجانية · تقويم ديسمبر',
         'kl-signiel': 'إطلالة برج لوتي — الحجز بالإنجليزية',
@@ -402,6 +409,7 @@ window.ANSIM = {
         },
         {
           key: 'seoul', icon: '🏙️', label: 'سيول', items: [
+            { id: 'ar-shinsegae', t: 'ميونغدونغ — جولة شينسيغيه سكوير الليلية', s: 'غومتانغ ← موقع التصوير ← 3 فنادق على 3–9 دقائق', u: 'https://ansimtravel.pages.dev/ar/shinsegae/' },
             { id: 'cr-seouldal', t: '«سيول دال» — منطاد حديقة يويو', s: '130 مترًا · 15 دقيقة · الحجز بالإنجليزية', u: 'https://creatrip.com/en/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'ar-tripcom-tour', t: 'Trip.com — جولات وتذاكر سيول', s: 'احجز مسبقًا · دخول بـ QR', u: 'https://www.dpbolvw.net/click-101947030-15735051?sid=ar-tour&url=https%3A%2F%2Far.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'ar-winter', t: 'مهرجان سيول الشتوي 2026 — خمسة أماكن مجانية', s: '12.11–1.31 · المواعيد ومخارج المترو', u: 'https://ansimtravel.pages.dev/ar/winter/' },
