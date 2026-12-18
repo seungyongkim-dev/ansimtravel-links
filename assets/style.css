@@ -457,6 +457,54 @@ details.sec.empty { display: none; }
 }
 .pr p { margin: 0; font-size: 11.5px; line-height: 1.6; color: var(--muted); }
 
+/* ---- Pickle invite (footer, bottom of language hubs) ---------------------- */
+.pickle-invite {
+  margin-top: 18px;
+  padding: 16px 15px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--accent-soft) 0%, var(--card) 82%);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.pickle-invite .pi-badge {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: .01em;
+  color: var(--accent-ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+.pickle-invite .pi-lead {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.pickle-invite .pi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+}
+.pickle-invite .pi-btn:active { transform: scale(.99); }
+.pickle-invite .pi-arrow { font-size: 14px; line-height: 1; }
+body[data-lang="ar"] .pickle-invite .pi-btn { color: #0B0F0D; }
+
 .foot {
   margin-top: 18px;
   display: flex; flex-direction: column; align-items: center; gap: 10px;
