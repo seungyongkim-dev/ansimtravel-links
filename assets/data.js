@@ -256,9 +256,10 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_en' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_en/' }
       ],
-      featured: ['en-everland-2park', 'en-shinsegae', 'cr-seouldal', 'en-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['en-everland-2park', 'en-shinsegae', 'en-seosullagil', 'cr-seouldal', 'en-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
       featuredSub: {
         'en-shinsegae': 'Wall glows till midnight · shoot after 21:30 · 3 hotels',
+        'en-seosullagil': 'World\'s Coolest Neighbourhood 2026 · stone-wall lane + 3 hotels',
         'cr-seouldal': '130 m · 15 min · best at sunset',
         'en-winter': 'All five free · December calendar',
         'en-everland-2park': 'Chiikawa 10 m tree from Dec 19 · spa same day',
@@ -288,6 +289,7 @@ window.ANSIM = {
         {
           key: 'seoul', icon: '🏙️', label: 'Seoul', items: [
             { id: 'en-shinsegae', t: 'Myeongdong — Shinsegae Square night route', s: 'Gomtang → photo spot → 3 hotels, 3–9 min walk', u: 'https://ansimtravel.pages.dev/en/shinsegae/' },
+            { id: 'en-seosullagil', t: 'Seosullagil — one-day route · Jongno 3-ga', s: 'World\'s Coolest Neighbourhood 2026 · stone-wall lunch · hanok café · 3 hotels', u: 'https://ansimtravel.pages.dev/en/seosullagil/' },
             { id: 'cr-seouldal', t: 'SEOULDAL boarding pass — Yeouido balloon', s: '130 m · 15 min · foreigner-only ticket', u: 'https://creatrip.com/en/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'en-tripcom-tour', t: 'Trip.com — Seoul tours & tickets', s: 'Book ahead · QR entry on the day', u: 'https://www.dpbolvw.net/click-101947027-15735051?sid=en-tour&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274%26locale%3Den-XX' },
             { id: 'en-winter', t: '2026 Seoul Winter Festival — 5 free light spots', s: '12.11–1.31 · hours & subway exits', u: 'https://ansimtravel.pages.dev/en/winter/' },
