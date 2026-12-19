@@ -180,9 +180,10 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_tw/' },
         { k: 'blog', u: 'https://ansimtravel.pixnet.net/blog' }
       ],
-      featured: ['tw-everland-2park', 'tw-shinsegae', 'cr-seouldal', 'tw-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['tw-everland-2park', 'tw-shinsegae', 'tw-seosullagil', 'cr-seouldal', 'tw-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
       featuredSub: {
         'tw-shinsegae': '外牆亮到24點・好拍是21:30以後 3間住宿',
+        'tw-seosullagil': '全球最酷街區・鍾路3街 石牆巷與住宿3選',
         'cr-seouldal': '130公尺・約15分・傍晚夜景最值得',
         'tw-winter': '5 個地點全部免費・12 月行事曆',
         'tw-everland-2park': '吉伊卡哇 10m 聖誕樹 12/19 開幕・溫泉同日OK',
@@ -212,6 +213,7 @@ window.ANSIM = {
         {
           key: 'seoul', icon: '🏙️', label: '首爾', items: [
             { id: 'tw-shinsegae', t: '明洞 新世界廣場 夜遊路線', s: '牛骨湯→外牆拍照→走路3〜9分鐘的3間住宿', u: 'https://ansimtravel.pages.dev/tw/shinsegae/' },
+            { id: 'tw-seosullagil', t: '西巡邏道（서순라길）一日路線', s: '全球最酷街區・鍾路3街／石牆咖啡・韓屋午餐・住宿3選', u: 'https://ansimtravel.pages.dev/tw/seosullagil/' },
             { id: 'cr-seouldal', t: '首爾之月（SEOULDAL）搭乘券', s: '130公尺・約15分・外國人專用票', u: 'https://creatrip.com/zh-TW/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'tw-tripcom-tour', t: 'Trip.com 首爾 行程・門票', s: '中文預訂・當日 QR 入場', u: 'https://www.jdoqocy.com/click-101947022-15735051?sid=tw-tour&url=https%3A%2F%2Ftw.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'tw-winter', t: '2026 首爾冬季慶典 5 個地點', s: '12.11〜1.31・時間・地鐵出口整理', u: 'https://ansimtravel.pages.dev/tw/winter/' },
