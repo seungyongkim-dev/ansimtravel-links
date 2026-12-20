@@ -98,7 +98,7 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_jp/' },
         { k: 'blog', u: 'https://ameblo.jp/ansimtravel-jp' }
       ],
-      featured: ['jp-shinsegae', 'jp-seosullagil', 'kl-everland', 'cr-seouldal', 'jp-hnd-pus-flight'],
+      featured: ['jp-shinsegae', 'jp-seosullagil', 'kl-everland', 'jp-hnd-pus-flight'],
       featuredSub: {
         'jp-shinsegae': '壁は24時まで・でも撮れるのは21:30以降 宿3選',
         'jp-seosullagil': '世界一の街・鍾路3街 石垣の路地と宿3選',
@@ -180,7 +180,7 @@ window.ANSIM = {
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_tw/' },
         { k: 'blog', u: 'https://ansimtravel.pixnet.net/blog' }
       ],
-      featured: ['tw-everland-2park', 'tw-shinsegae', 'tw-seosullagil', 'cr-seouldal', 'tw-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['tw-everland-2park', 'tw-shinsegae', 'tw-seosullagil', 'cr-seouldal'],
       featuredSub: {
         'tw-shinsegae': '外牆亮到24點・好拍是21:30以後 3間住宿',
         'tw-seosullagil': '全球最酷街區・鍾路3街 石牆巷與住宿3選',
@@ -256,7 +256,7 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_en' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_en/' }
       ],
-      featured: ['en-everland-2park', 'en-shinsegae', 'en-seosullagil', 'cr-seouldal', 'en-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['en-everland-2park', 'en-shinsegae', 'en-seosullagil', 'cr-seouldal'],
       featuredSub: {
         'en-shinsegae': 'Wall glows till midnight · shoot after 21:30 · 3 hotels',
         'en-seosullagil': 'World\'s Coolest Neighbourhood 2026 · stone-wall lane + 3 hotels',
@@ -326,7 +326,7 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_es' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_es/' }
       ],
-      featured: ['es-shinsegae', 'cr-seouldal', 'es-winter', 'kl-skycapsule', 'kl-busanpass', 'kl-lotte-market'],
+      featured: ['es-shinsegae', 'cr-seouldal', 'es-winter', 'kl-skycapsule'],
       featuredSub: {
         'es-shinsegae': 'Fachada hasta medianoche · fotos después de las 21:30 · 3 hoteles',
         'cr-seouldal': '130 m · 15 min · mejor al atardecer',
@@ -388,7 +388,7 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_ar' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_ar/' }
       ],
-      featured: ['ar-shinsegae', 'cr-seouldal', 'ar-winter', 'kl-signiel', 'kl-lotte-market', 'kk-yacht'],
+      featured: ['ar-shinsegae', 'cr-seouldal', 'ar-winter', 'kl-signiel'],
       featuredSub: {
         'ar-shinsegae': 'الواجهة حتى منتصف الليل · التصوير بعد 21:30 · 3 فنادق',
         'cr-seouldal': '130 مترًا · 15 دقيقة · الحجز بالإنجليزية',
