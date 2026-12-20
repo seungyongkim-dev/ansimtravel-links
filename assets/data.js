@@ -326,8 +326,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_es' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_es/' }
       ],
-      featured: ['es-shinsegae', 'cr-seouldal', 'es-winter', 'kl-skycapsule'],
+      featured: ['es-seosullagil', 'es-shinsegae', 'cr-seouldal', 'es-winter'],
       featuredSub: {
+        'es-seosullagil': 'El barrio más cool del mundo 2026 · callejón del muro + 3 hoteles',
         'es-shinsegae': 'Fachada hasta medianoche · fotos después de las 21:30 · 3 hoteles',
         'cr-seouldal': '130 m · 15 min · mejor al atardecer',
         'es-winter': 'Los cinco gratis · calendario de diciembre',
@@ -357,6 +358,7 @@ window.ANSIM = {
         {
           key: 'seoul', icon: '🏙️', label: 'Seúl', items: [
             { id: 'es-shinsegae', t: 'Myeongdong — ruta nocturna Shinsegae Square', s: 'Gomtang → punto foto → 3 hoteles a 3–9 min', u: 'https://ansimtravel.pages.dev/es/shinsegae/' },
+            { id: 'es-seosullagil', t: 'Seosullagil — ruta de un día · Jongno 3-ga', s: 'El barrio más cool del mundo 2026 · almuerzo junto al muro · café hanok · 3 hoteles', u: 'https://ansimtravel.pages.dev/es/seosullagil/' },
             { id: 'cr-seouldal', t: 'SEOULDAL — globo de Yeouido', s: '130 m · 15 min · entrada para extranjeros', u: 'https://creatrip.com/es/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'es-tripcom-tour', t: 'Trip.com — tours y entradas en Seúl', s: 'Reserva con antelación · entrada con QR', u: 'https://www.jdoqocy.com/click-101935041-15735051?sid=es-tour&url=https%3A%2F%2Fes.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'es-winter', t: 'Festival de Invierno de Seúl 2026 — 5 lugares gratis', s: '12.11–1.31 · horarios y salidas de metro', u: 'https://ansimtravel.pages.dev/es/winter/' },
@@ -388,8 +390,9 @@ window.ANSIM = {
         { k: 'youtube', u: 'https://www.youtube.com/@ansimtravel_ar' },
         { k: 'instagram', u: 'https://www.instagram.com/ansimtravel_ar/' }
       ],
-      featured: ['ar-shinsegae', 'cr-seouldal', 'ar-winter', 'kl-signiel'],
+      featured: ['ar-seosullagil', 'ar-shinsegae', 'cr-seouldal', 'ar-winter'],
       featuredSub: {
+        'ar-seosullagil': 'أروع حي في العالم 2026 · زقاق الجدار الحجري و3 فنادق',
         'ar-shinsegae': 'الواجهة حتى منتصف الليل · التصوير بعد 21:30 · 3 فنادق',
         'cr-seouldal': '130 مترًا · 15 دقيقة · الحجز بالإنجليزية',
         'ar-winter': 'الخمسة مجانية · تقويم ديسمبر',
@@ -426,6 +429,7 @@ window.ANSIM = {
         {
           key: 'seoul', icon: '🏙️', label: 'سيول', items: [
             { id: 'ar-shinsegae', t: 'ميونغدونغ — جولة شينسيغيه سكوير الليلية', s: 'غومتانغ ← موقع التصوير ← 3 فنادق على 3–9 دقائق', u: 'https://ansimtravel.pages.dev/ar/shinsegae/' },
+            { id: 'ar-seosullagil', t: 'سوسونلاغيل — مسار يوم واحد · جونغنو 3-غا', s: 'أروع حي في العالم 2026 · غداء على الجدار · مقهى هانوك · 3 فنادق', u: 'https://ansimtravel.pages.dev/ar/seosullagil/' },
             { id: 'cr-seouldal', t: '«سيول دال» — منطاد حديقة يويو', s: '130 مترًا · 15 دقيقة · الحجز بالإنجليزية', u: 'https://creatrip.com/en/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
             { id: 'ar-tripcom-tour', t: 'Trip.com — جولات وتذاكر سيول', s: 'احجز مسبقًا · دخول بـ QR', u: 'https://www.dpbolvw.net/click-101947030-15735051?sid=ar-tour&url=https%3A%2F%2Far.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
             { id: 'ar-winter', t: 'مهرجان سيول الشتوي 2026 — خمسة أماكن مجانية', s: '12.11–1.31 · المواعيد ومخارج المترو', u: 'https://ansimtravel.pages.dev/ar/winter/' },
