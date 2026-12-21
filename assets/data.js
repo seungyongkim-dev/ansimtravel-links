@@ -156,6 +156,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'プサン', items: [
+            { id: 'jp-gwangalli', t: '広安里カウントダウン 2027・宿3選', s: '12/31 ドローン3,000機＋海辺の宿3選・アクセス', u: 'https://ansimtravel.pages.dev/jp/gwangalli/' },
             { id: 'kl-skycapsule', t: '釜山スカイカプセル', s: '青沙浦・ブルーライン', u: 'https://www.klook.com/ja/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: '釜山・広安里ヨットツアー', s: '₩24,000〜', u: 'https://www.kkday.com/ja/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
             { id: 'kk-songdo', t: '松島海上ケーブルカー', s: '事前予約・割引', u: 'https://www.kkday.com/ja/product/19674-busan-air-cruise-songdo-marine-cable-car-ticket-south-korea?cid=28242' },
