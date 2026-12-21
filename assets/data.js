@@ -236,6 +236,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: '釜山', items: [
+            { id: 'tw-gwangalli', t: '廣安里跨年倒數 2027・住宿3選', s: '12/31 3,000架無人機＋海邊住宿3選・交通', u: 'https://ansimtravel.pages.dev/tw/gwangalli/' },
             { id: 'kl-skycapsule', t: '釜山天空膠囊列車', s: '青沙浦・海雲台藍線公園', u: 'https://www.klook.com/zh-TW/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: '釜山廣安里遊艇之旅', s: '₩24,000 起', u: 'https://www.kkday.com/zh-tw/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
             { id: 'kk-songdo', t: '松島海上纜車', s: '事前預約・折扣', u: 'https://www.kkday.com/zh-tw/product/19674-busan-air-cruise-songdo-marine-cable-car-ticket-south-korea?cid=28242' },
@@ -307,6 +308,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'Busan', items: [
+            { id: 'en-gwangalli', t: 'Gwangalli Countdown 2027 · 3 beach hotels', s: '12/31 3,000 drones + 3 beachfront hotels · access', u: 'https://ansimtravel.pages.dev/en/gwangalli/' },
             { id: 'kl-skycapsule', t: 'Busan Sky Capsule', s: 'Haeundae Blueline Park', u: 'https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: 'Gwangalli yacht tour', s: 'From ₩24,000', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
             { id: 'kk-songdo', t: 'Songdo Marine Cable Car', s: 'Advance ticket', u: 'https://www.kkday.com/en/product/19674?cid=28242' },
