@@ -373,6 +373,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'Busan', items: [
+            { id: 'es-gwangalli', t: 'Gwangalli — cuenta atrás 2027 · 3 hoteles', s: '31/12 · 3.000 drones en Busan · 3 hoteles a 1–2 min de la playa', u: 'https://ansimtravel.pages.dev/es/gwangalli/' },
             { id: 'kl-skycapsule', t: 'Sky Capsule de Busan', s: 'Haeundae Blueline Park', u: 'https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: 'Paseo en yate por Gwangalli', s: 'Desde ₩24,000', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
             { id: 'kk-songdo', t: 'Teleférico marino de Songdo', s: 'Entrada anticipada', u: 'https://www.kkday.com/en/product/19674?cid=28242' },
@@ -446,6 +447,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'بوسان', items: [
+            { id: 'ar-gwangalli', t: 'غوانغالي — العدّ التنازلي 2027 · 3 فنادق', s: '31/12 · 3,000 طائرة درون في بوسان · 3 فنادق على الشاطئ', u: 'https://ansimtravel.pages.dev/ar/gwangalli/' },
             { id: 'kk-yacht', t: 'جولة يخت غوانغالي في بوسان', s: 'من 24,000 وون — الحجز بالإنجليزية', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' }
           ]
         }
