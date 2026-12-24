@@ -156,6 +156,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'プサン', items: [
+            { id: 'jp-jeonpo', t: '田浦カフェ通り・工具通り 半日コース・宿3選', s: 'NYTが選んだ路地・カフェ3・ご飯3・ショップ4・宿3選', u: 'https://ansimtravel.pages.dev/jp/jeonpo/' },
             { id: 'jp-gwangalli', t: '広安里カウントダウン 2027・宿3選', s: '12/31 ドローン3,000機＋海辺の宿3選・アクセス', u: 'https://ansimtravel.pages.dev/jp/gwangalli/' },
             { id: 'kl-skycapsule', t: '釜山スカイカプセル', s: '青沙浦・ブルーライン', u: 'https://www.klook.com/ja/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: '釜山・広安里ヨットツアー', s: '₩24,000〜', u: 'https://www.kkday.com/ja/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
