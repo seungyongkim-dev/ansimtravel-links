@@ -311,6 +311,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'Busan', items: [
+            { id: 'en-yeongdo', t: 'Yeongdo — Bongnae-dong Wharf & Huinnyeoul half-day · 3 hotels', s: 'Harbour café wharf 3 · food 3 · Huinnyeoul · 3 hotels', u: 'https://ansimtravel.pages.dev/en/yeongdo/' },
             { id: 'en-gwangalli', t: 'Gwangalli Countdown 2027 · 3 beach hotels', s: '12/31 3,000 drones + 3 beachfront hotels · access', u: 'https://ansimtravel.pages.dev/en/gwangalli/' },
             { id: 'kl-skycapsule', t: 'Busan Sky Capsule', s: 'Haeundae Blueline Park', u: 'https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: 'Gwangalli yacht tour', s: 'From ₩24,000', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
