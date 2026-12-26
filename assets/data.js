@@ -156,6 +156,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'プサン', items: [
+            { id: 'jp-yeongdo', t: '影島 ポンネドン物揚場・ヒニョウル文化村 半日コース・宿3選', s: '港の倉庫街カフェ3・ご飯3・ヒニョウル・宿3選', u: 'https://ansimtravel.pages.dev/jp/yeongdo/' },
             { id: 'jp-jeonpo', t: '田浦カフェ通り・工具通り 半日コース・宿3選', s: 'NYTが選んだ路地・カフェ3・ご飯3・ショップ4・宿3選', u: 'https://ansimtravel.pages.dev/jp/jeonpo/' },
             { id: 'jp-gwangalli', t: '広安里カウントダウン 2027・宿3選', s: '12/31 ドローン3,000機＋海辺の宿3選・アクセス', u: 'https://ansimtravel.pages.dev/jp/gwangalli/' },
             { id: 'kl-skycapsule', t: '釜山スカイカプセル', s: '青沙浦・ブルーライン', u: 'https://www.klook.com/ja/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
