@@ -452,6 +452,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: 'بوسان', items: [
+            { id: 'ar-yeongdo', t: 'يونغدو — ميناء بونغني-دونغ وقرية هيونيول · نصف يوم · 3 فنادق', s: 'شارع مقاهي الميناء · طعام 3 · 3 فنادق', u: 'https://ansimtravel.pages.dev/ar/yeongdo/' },
             { id: 'ar-gwangalli', t: 'غوانغالي — العدّ التنازلي 2027 · 3 فنادق', s: '31/12 · 3,000 طائرة درون في بوسان · 3 فنادق على الشاطئ', u: 'https://ansimtravel.pages.dev/ar/gwangalli/' },
             { id: 'kk-yacht', t: 'جولة يخت غوانغالي في بوسان', s: 'من 24,000 وون — الحجز بالإنجليزية', u: 'https://www.kkday.com/en/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' }
           ]
