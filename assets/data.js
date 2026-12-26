@@ -238,6 +238,7 @@ window.ANSIM = {
         },
         {
           key: 'busan', icon: '🚡', label: '釜山', items: [
+            { id: 'tw-yeongdo', t: '影島 蓬萊洞物揚場・白淺灘文化村 半日路線・住宿3選', s: '港邊倉庫街咖啡3・美食3・白淺灘・住宿3選', u: 'https://ansimtravel.pages.dev/tw/yeongdo/' },
             { id: 'tw-gwangalli', t: '廣安里跨年倒數 2027・住宿3選', s: '12/31 3,000架無人機＋海邊住宿3選・交通', u: 'https://ansimtravel.pages.dev/tw/gwangalli/' },
             { id: 'kl-skycapsule', t: '釜山天空膠囊列車', s: '青沙浦・海雲台藍線公園', u: 'https://www.klook.com/zh-TW/activity/133293-haeundae-blueline-park-ticket-in-busan/?aid=144469' },
             { id: 'kk-yacht', t: '釜山廣安里遊艇之旅', s: '₩24,000 起', u: 'https://www.kkday.com/zh-tw/product/134684-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea?cid=28242' },
