@@ -412,7 +412,7 @@ window.ANSIM = {
       sections: [
         {
           key: 'hotel', icon: '🏨', label: 'الفنادق', items: [
-            { id: 'ar-tripcom-hotel', t: 'Trip.com — فنادق سيول', s: 'إلغاء مجاني في معظم الغرف', u: 'https://www.tkqlhce.com/click-101947030-15735051?sid=ar-hotel&url=https%3A%2F%2Far.trip.com%2Fhotels%2Flist%3Fcity%3D274' },
+            { id: 'ar-tripcom-hotel', t: 'Trip.com — فنادق سيول', s: 'إلغاء مجاني في معظم الغرف', u: 'https://www.tkqlhce.com/click-101947030-15735051?sid=ar-hotel&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274%26locale%3Dar-XX' },
             { id: 'st-seoul', t: 'قارِن أسعار فنادق سيول', s: 'Booking.com · Agoda · Expedia', u: 'https://go.stay22.com/ansimtravel/Xz-GgKQnHw' },
             { id: 'kl-signiel', t: 'سيغنيل سيول — فندق في برج لوتي', s: 'الحجز بالإنجليزية', u: 'https://www.klook.com/en-AE/hotels/detail/558233-signiel-seoul/?aid=144469' },
             { id: 'kl-fourseasons', t: 'فورسيزونز سيول — خمس نجوم في وسط المدينة', s: '', u: 'https://www.klook.com/en-AE/search/result/?query=Four+Seasons+Hotel+Seoul&aid=144469' },
@@ -427,7 +427,7 @@ window.ANSIM = {
           key: 'transport', icon: '✈️', label: 'المطار والتنقل', items: [
             { id: 'kl-korea-rail', t: 'تذاكر قطار KTX — سيول ↔ بوسان', s: 'شريك كوريل — الحجز بالإنجليزية', u: 'https://www.klook.com/en-AE/korea-rail/?aid=144469' },
             { id: 'kiwitaxi-ar', t: 'سيارة خاصة من مطار إنتشون إلى سيول', s: 'بريميوم حتى ٦ أشخاص', u: 'https://kiwitaxi.tpk.ro/XRwxKu0v' },
-            { id: 'ar-tripcom-airport', t: 'Trip.com — توصيل مطار إنتشون ⇄ سيول', s: 'سعر ثابت · انتظار مجاني عند تأخر الرحلة', u: 'https://www.kqzyfj.com/click-101947030-15735051?sid=ar-airport&url=https%3A%2F%2Far.trip.com%2Fairport-transfers%2Fairport-icn%2F' },
+            { id: 'ar-tripcom-airport', t: 'Trip.com — توصيل مطار إنتشون ⇄ سيول', s: 'سعر ثابت · انتظار مجاني عند تأخر الرحلة', u: 'https://www.kqzyfj.com/click-101947030-15735051?sid=ar-airport&url=https%3A%2F%2Fwww.trip.com%2F%3Flocale%3Dar-XX' },
             { id: 'tp-welcome', t: 'استقبال باسمك في المطار', s: 'Welcome Pickups — سائق يتحدث الإنجليزية', u: 'https://tp.media/r?campaign_id=627&marker=812611&p=8919&sub_id=wp_icn_ar&trs=607502&u=https%253A%252F%252Fwww.welcomepickups.com%252Fseoul%252Fairport-transfer%252F' },
             { id: 'tp-gettransfer', t: 'ليموزين وسيارات فاخرة مع سائق', s: 'GetTransfer — اختر الفئة', u: 'https://tp.media/r?campaign_id=147&marker=812611&p=4439&sub_id=gt_icn_ar&trs=607502&u=https%253A%252F%252Fgettransfer.com%252Fen%252Fdirections%252Fsouthkorea%252Fseoul%252Fairports%252Ficn' },
             { id: 'kl-escort', t: 'مرافقة VIP في مطار إنتشون', s: 'والمسار السريع للمؤهلين فقط', u: 'https://www.klook.com/en-AE/activity/165331-incheon-airport-private-escort-service-fast-track-service/?aid=144469' },
@@ -440,7 +440,7 @@ window.ANSIM = {
             { id: 'ar-shinsegae', t: 'ميونغدونغ — جولة شينسيغيه سكوير الليلية', s: 'غومتانغ ← موقع التصوير ← 3 فنادق على 3–9 دقائق', u: 'https://ansimtravel.pages.dev/ar/shinsegae/' },
             { id: 'ar-seosullagil', t: 'سوسونلاغيل — مسار يوم واحد · جونغنو 3-غا', s: 'أروع حي في العالم 2026 · غداء على الجدار · مقهى هانوك · 3 فنادق', u: 'https://ansimtravel.pages.dev/ar/seosullagil/' },
             { id: 'cr-seouldal', t: '«سيول دال» — منطاد حديقة يويو', s: '130 مترًا · 15 دقيقة · الحجز بالإنجليزية', u: 'https://creatrip.com/en/spot/14896?utm_source=AFF-t8umrvl&aff_id=AFF-t8umrvl' },
-            { id: 'ar-tripcom-tour', t: 'Trip.com — جولات وتذاكر سيول', s: 'احجز مسبقًا · دخول بـ QR', u: 'https://www.dpbolvw.net/click-101947030-15735051?sid=ar-tour&url=https%3A%2F%2Far.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274' },
+            { id: 'ar-tripcom-tour', t: 'Trip.com — جولات وتذاكر سيول', s: 'احجز مسبقًا · دخول بـ QR', u: 'https://www.dpbolvw.net/click-101947030-15735051?sid=ar-tour&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Flist%3Fcity%3D274%26locale%3Dar-XX' },
             { id: 'ar-winter', t: 'مهرجان سيول الشتوي 2026 — خمسة أماكن مجانية', s: '12.11–1.31 · المواعيد ومخارج المترو', u: 'https://ansimtravel.pages.dev/ar/winter/' },
             { id: 'kl-lotte-market', t: 'سوق كريسماس لوتي تاون 2026', s: 'تذكرة دخول مجانية', u: 'https://www.klook.com/en-US/activity/240028-lotte-department-store-christmas-market-free-admission-ticket/?aid=144469' },
             { id: 'kl-lotte-world', t: 'لوتي وورلد + أولوية دخول السوق', s: '41,000 وون', u: 'https://www.klook.com/en-US/activity/251-lotte-world-seoul/?aid=144469' },
