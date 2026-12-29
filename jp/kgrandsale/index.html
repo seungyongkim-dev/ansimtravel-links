@@ -126,6 +126,27 @@
   table.cmp tbody th { width: 82px; background: var(--bg); font-weight: 700; color: var(--muted); white-space: nowrap; }
   table.cmp td b { font-weight: 700; }
 
+  .ameba-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    min-height: var(--tap);
+    margin: 2px 0 0;
+    padding: 12px 16px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 800;
+    letter-spacing: .01em;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform .15s ease;
+  }
+  .ameba-btn:active { transform: scale(.99); }
+
   @media (max-width: 359px) {
     .hotel { grid-template-columns: 1fr; }
     .hotel .cta { justify-self: start; }
@@ -146,6 +167,8 @@
   </header>
 
   <main>
+
+    <a class="ameba-btn" href="https://ameblo.jp/ansimtravel-jp/entry-12988859456.html" target="_blank" rel="noopener noreferrer">📖 詳細ガイド（Amebaブログ）</a>
 
     <!-- 1. コリアグランドセール公式（非アフィリエイト） -->
     <section class="card" id="coupon" aria-labelledby="coupon-title">
@@ -308,7 +331,7 @@
       <h2 id="map-title">🗺️ 明洞・乙支路 宿3選マップ</h2>
       <figure class="mapimg">
         <img src="../../assets/kgrandsale_myeongdong.webp" width="1080" height="1920" alt="明洞・乙支路 宿3選マップ。ヌーン・スクエア1Fの明洞ウェルカムセンターから明洞通り、明洞大聖堂、ロッテ百貨店、ウェスティン朝鮮ソウルをめぐる約2.0kmの徒歩ルートと、宿3選（スカイパーク明洞 I・アロフト ソウル明洞・ウェスティン朝鮮ソウル）と代替ホテルの位置。" loading="lazy" decoding="async">
-        <figcaption>地図データ © OpenStreetMap contributors ｜ 徒歩ルート：OSRM（OSM歩行グラフ）実測 2.06km・27.5分／Kakao 約2.0km・32分 ｜ 写真：Google Maps（ユーザー投稿）／Trip.com ｜ 2026-12-29 調べ</figcaption>
+        <figcaption>地図データ © OpenStreetMap contributors ｜ 徒歩ルート：OSRM（OSM歩行グラフ）実測 2.06km・27.5分／Kakao 約2.0km・32分 ｜ 写真：Trip.com（ホテル公式写真）／Korea Grand Sale 公式 ｜ 2026-12-29 調べ</figcaption>
       </figure>
       <p class="muted">ヌーン・スクエアから ① 徒歩6分 ② 徒歩4分 ③ 徒歩6分。明洞駅〜乙支路入口駅 徒歩圏｜空港バス 6015・6001・6701。</p>
     </section>
