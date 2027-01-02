@@ -25,14 +25,22 @@
   .hero h1 { font-size: 21px; line-height: 1.32; }
   .hero .lead { margin: 0 auto 10px; max-width: 350px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 
-  .brandbar {
-    display: inline-flex; align-items: center; gap: 8px;
-    margin: 2px auto 10px; padding: 6px 14px 6px 7px;
-    border-radius: 999px; background: #fff; border: 1px solid #CFE0FC;
-    box-shadow: 0 6px 16px rgba(40, 125, 250, .12);
-    font-size: 12px; font-weight: 800; color: #1356C8; letter-spacing: .01em;
+  /* Trip.com brand lockup (inline SVG badge + wordmark, no external images) */
+  .triplogo { display: block; flex: 0 0 auto; }
+  .brandcard {
+    display: inline-flex; align-items: center; gap: 9px;
+    margin: 2px 0 12px; padding: 8px 16px 8px 9px;
+    border-radius: 18px; background: #fff; border: 1px solid #CFE0FC;
+    box-shadow: 0 6px 16px rgba(40, 125, 250, .14); text-align: left;
   }
-  .triplogo { width: 24px; height: 24px; display: block; flex: 0 0 auto; }
+  .brandcard .triplogo { width: 34px; height: 34px; }
+  .wm {
+    display: block; font-family: Arial, Helvetica, sans-serif; font-weight: 900;
+    font-size: 21px; line-height: 1; letter-spacing: -.02em; color: #1446A0;
+  }
+  .wm .wdot { color: #FFB000; }
+  .wm .wcom { color: #287DFA; }
+  .bsub { display: block; margin-top: 3px; font-size: 10px; font-weight: 800; color: #4A6FA8; letter-spacing: .02em; }
 
   .prtop {
     margin: 12px auto 0; max-width: 360px; padding: 10px 12px;
@@ -59,6 +67,7 @@
     display: inline-block; margin: 0 0 8px; padding: 2px 9px; border-radius: 999px;
     background: #E8EDFA; color: #1F3A93; font-size: 10.5px; font-weight: 800; letter-spacing: .04em;
   }
+  .kicker.coupon { background: #FFF3D6; color: #7A5300; }
   .status {
     display: inline-flex; align-items: center; gap: 5px; margin: 0 0 10px;
     padding: 5px 12px; border-radius: 999px; background: #EAF2FE; border: 1px solid #CFE0FC;
@@ -88,31 +97,46 @@
     box-shadow: none;
   }
   .bigbtn.ghost small { color: #4A6FA8; opacity: 1; }
-  .bigbtn.plain {
-    background: var(--accent); color: #fff;
-    box-shadow: 0 8px 20px rgba(188, 95, 48, .22);
-  }
-  .bigbtn.plain small { opacity: .9; }
 
   .caveat { margin: 10px 0 0; padding: 8px 10px; border-radius: 8px; background: var(--accent-soft); font-size: 11.5px; line-height: 1.55; color: var(--muted); }
   .caveat b { font-weight: 700; }
 
-  .codebox {
-    margin-top: 10px; padding: 12px 13px; border-radius: var(--radius-sm);
-    background: var(--bg); border: 1px solid var(--line);
+  /* ---- coupon tickets (perforated ticket card) ---------------------------- */
+  .ticket {
+    position: relative; display: grid; grid-template-columns: 62px minmax(0, 1fr);
+    margin-top: 13px; border-radius: 16px; background: #fff;
+    border: 1px solid #DCE7F8; box-shadow: 0 6px 16px rgba(40, 125, 250, .08);
   }
-  .codebox.hl { background: #EFF5FF; border-color: #BBD5FC; }
-  .codehead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  .cname { font-size: 13px; font-weight: 800; line-height: 1.4; }
-  .ctag {
-    flex: 0 0 auto; padding: 3px 8px; border-radius: 999px;
-    background: #287DFA; color: #fff; font-size: 10px; font-weight: 800; white-space: nowrap;
+  .ticket.hl { border-color: #9CC4FB; box-shadow: 0 8px 22px rgba(40, 125, 250, .16); }
+  .tstub {
+    position: relative; display: flex; align-items: center; justify-content: center;
+    border-radius: 15px 0 0 15px;
+    background: linear-gradient(180deg, #EEF5FF 0%, #E1EDFF 100%);
   }
-  .ctag.soft { background: var(--accent-soft); color: var(--accent-ink); border: 1px solid var(--line); }
-  .coderow { display: flex; align-items: stretch; gap: 8px; margin-top: 8px; }
+  .tstub::after {
+    content: ""; position: absolute; top: 0; bottom: 0; right: -1px;
+    border-right: 2px dashed #B9D2F6;
+  }
+  .tstub .ticon { font-size: 25px; line-height: 1; }
+  .ticket::before, .ticket::after {
+    content: ""; position: absolute; left: calc(62px - 9px); width: 18px; height: 18px;
+    border-radius: 50%; background: var(--bg); border: 1px solid #DCE7F8; z-index: 2;
+  }
+  .ticket.hl::before, .ticket.hl::after { border-color: #9CC4FB; }
+  .ticket::before { top: -10px; }
+  .ticket::after { bottom: -10px; }
+  .tbody { min-width: 0; padding: 13px 14px 13px; }
+  .tcat { margin: 0 !important; font-size: 11px; font-weight: 700; color: var(--muted); line-height: 1.4; }
+  .tbadge {
+    display: inline-block; margin-inline-start: 4px; padding: 2px 7px; border-radius: 999px;
+    background: #FFB000; color: #3D2A00; font-size: 9.5px; font-weight: 800; vertical-align: 1px; white-space: nowrap;
+  }
+  .tdisc { margin: 2px 0 0 !important; font-size: 20px; font-weight: 900; line-height: 1.2; letter-spacing: -.01em; color: #1446A0; }
+  .tdisc small { font-size: 11px; font-weight: 700; color: var(--muted); letter-spacing: 0; margin-inline-start: 3px; }
+  .coderow { display: flex; align-items: stretch; gap: 8px; margin-top: 9px; }
   .coderow code {
     flex: 1 1 auto; min-width: 0; display: flex; align-items: center; justify-content: center;
-    padding: 11px 10px; border-radius: 12px; background: #fff; border: 1.5px dashed #287DFA;
+    padding: 11px 8px; border-radius: 12px; background: #F4F8FF; border: 1.5px dashed #287DFA;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 15px; font-weight: 800; letter-spacing: .04em; color: #0E3E9E;
     overflow-wrap: anywhere; text-align: center;
@@ -125,8 +149,18 @@
   }
   .copybtn:active { transform: scale(.97); }
   .copybtn.ok { background: #0B6B57; box-shadow: 0 6px 14px rgba(11, 107, 87, .25); }
-  .cnote { margin: 8px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--muted); }
-  .cnote b { color: var(--ink); font-weight: 700; }
+  .tnote { margin: 8px 0 0 !important; font-size: 11.5px; line-height: 1.6; color: var(--muted); }
+  .tnote b { color: var(--ink); font-weight: 700; }
+  .tcta {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 46px; margin-top: 11px; padding: 10px 12px; border-radius: 12px;
+    background: #287DFA; color: #fff; font-size: 12.5px; font-weight: 800;
+    letter-spacing: .01em; text-align: center;
+    box-shadow: 0 6px 14px rgba(40, 125, 250, .22);
+    transition: transform .15s ease;
+  }
+  .tcta:active { transform: scale(.99); }
+  .tcta .ar { font-weight: 800; }
 
   .hotels { display: grid; gap: 9px; margin-top: 10px; }
   .hotel {
@@ -144,10 +178,7 @@
     font-size: 11.5px; font-weight: 700; white-space: nowrap;
   }
   .hotel .cta .pchip { color: #fff; background: rgba(255, 255, 255, .2); border-color: transparent; padding: 2px 6px; font-size: 9.5px; }
-  .seemore {
-    display: inline-block; margin-top: 8px; font-size: 11.5px; color: #1356C8;
-    text-decoration: underline; font-weight: 700;
-  }
+
   .updatenote {
     margin-top: 12px; padding: 10px 12px; border-radius: 12px;
     background: #FFF7E6; border: 1px solid #F3DDA6; font-size: 11.5px; line-height: 1.6; color: #7A5300;
@@ -157,6 +188,8 @@
   @media (max-width: 359px) {
     .hotel { grid-template-columns: 1fr; }
     .hotel .cta { justify-self: start; }
+    .ticket { grid-template-columns: 54px minmax(0, 1fr); }
+    .ticket::before, .ticket::after { left: calc(54px - 9px); }
     .coderow code { font-size: 13.5px; }
     .copybtn { padding: 0 12px; }
   }
@@ -169,11 +202,14 @@
 
   <header class="hero">
     <p class="eyebrow">2027.01.02 · TRIP.COM COUPONS · #PR</p>
-    <div class="brandbar">
-      <svg class="triplogo" viewBox="0 0 64 64" role="img" aria-label="Trip.com"><circle cx="32" cy="32" r="32" fill="#287DFA"/><text x="32" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Trip.</text></svg>
-      <span>Trip.com クーポン・セールまとめ</span>
+    <div class="brandcard">
+      <svg class="triplogo" viewBox="0 0 64 64" role="img" aria-label="Trip.com"><circle cx="32" cy="32" r="32" fill="#287DFA"/><text x="31.5" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Trip<tspan fill="#FFB000">.</tspan></text></svg>
+      <span>
+        <span class="wm">Trip<span class="wdot">.</span><span class="wcom">com</span></span>
+        <span class="bsub">クーポン・セールまとめ</span>
+      </span>
     </div>
-    <h1>Trip.com クーポン＆<br>新春初売り 韓国特集</h1>
+    <h1>新春初売り 韓国特集と<br>Trip.com 割引コード</h1>
     <p class="handle">@ansimtravel_jp</p>
     <p class="lead">韓国KTXの10%OFFコードから、1月4日0:00スタートの「新春初売り」韓国特集、春のソウル桜に使える宿探しまで。いま使えるTrip.comの割引情報をひとつにまとめました（2027-01-02時点）。</p>
     <div class="prtop"><b>#PR</b>｜当サイトはTrip.comアフィリエイトプログラム参加サイトです。このページのTrip.comリンクは広告（PR）リンクで、予約・購入により当チャンネルに紹介料が入ることがありますが、お客様のお支払い額は変わりません。</div>
@@ -184,7 +220,7 @@
     <!-- ① 新春初売り -->
     <section class="card" id="hatsuuri" aria-labelledby="hatsuuri-title">
       <span class="kicker">Trip.com・PR｜2027.01.02 時点</span>
-      <h2 id="hatsuuri-title"><svg class="triplogo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#287DFA"/><text x="32" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Trip.</text></svg>🎟️ 新春初売り！韓国（1/4 00:00〜1/31）</h2>
+      <h2 id="hatsuuri-title"><svg class="triplogo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#287DFA"/><text x="31.5" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Trip<tspan fill="#FFB000">.</tspan></text></svg>🎟️ 新春初売り！韓国（1/4 00:00〜1/31）</h2>
       <p class="status">⏰ 1月4日(月) 00:00 オープン予定｜いまは予告ページのみ公開中</p>
       <dl class="facts">
         <div><dt>期間</dt><dd><b>2027年1月4日(月)0:00〜1月31日(日)</b>／「Trip.com 新春 初売り！」</dd></div>
@@ -192,7 +228,7 @@
         <div><dt>韓国特集</dt><dd>「Super World Week 韓国」— <b>1月4日(月)0:00に公開予定</b>（2027-01-02時点の予告ページには「新春初売りSALE 1月4日スタート！」と表示）</dd></div>
         <div><dt>特典</dt><dd>毎週木曜12:00に<b>2,027円OFFクーポン</b>（ホテル・航空券＋ホテル）を数量限定で配布／<b>韓国対象ホテルに1泊2,027円</b>の特別プランを数量限定で販売</dd></div>
       </dl>
-      <a class="bigbtn" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-deals&amp;url=https%3A%2F%2Fjp.trip.com%2Fsale%2Fdeals%2F" target="_blank" rel="sponsored noopener noreferrer"><span class="bt"><svg class="triplogo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FFFFFF"/><text x="32" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#287DFA" letter-spacing="-0.5">Trip.</text></svg>公式 割引・クーポンページを見る</span><small>いま使えるクーポン・セールを確認（PR）</small></a>
+      <a class="bigbtn" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-deals&amp;url=https%3A%2F%2Fjp.trip.com%2Fsale%2Fdeals%2F" target="_blank" rel="sponsored noopener noreferrer"><span class="bt"><svg class="triplogo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FFFFFF"/><text x="31.5" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1446A0" letter-spacing="-0.5">Trip<tspan fill="#FFB000">.</tspan></text></svg>公式 割引・クーポンページを見る</span><small>いま使えるクーポン・セールを確認（PR）</small></a>
       <a class="bigbtn ghost" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-hatsuuri&amp;url=https%3A%2F%2Fjp.trip.com%2Fsale%2Fw%2F4225%2Fsuper-worldweek-kr.html%3Flocale%3Dja-JP" target="_blank" rel="sponsored noopener noreferrer"><span class="bt">🌸 新春初売り 韓国特集（予告ページ）</span><small>1/4(月)0:00〜1/31｜Super World Week 韓国</small></a>
       <a class="bigbtn ghost" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-seoul&amp;url=https%3A%2F%2Fjp.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener noreferrer"><span class="bt">🏨 ソウルのホテルを空室検索（Trip.com）</span><small>春の桜シーズンは「無料キャンセル」プランで先に押さえる</small></a>
       <p class="caveat">※ 1月4日(月)0:00より前は初売りの特典はまだ適用されません。オープン直後はアクセスが集中したり、特典の条件・枚数が予告と変わる場合があります。必ず各公式ページの表示を確認してください。</p>
@@ -201,36 +237,54 @@
 
     <!-- ② いつでも使える割引コード -->
     <section class="card" id="codes" aria-labelledby="codes-title">
-      <span class="kicker">Trip.com・PR｜公式案内 2026-12-28 時点</span>
+      <span class="kicker coupon">Trip.com・PR｜公式案内 2026-12-28 時点</span>
       <h2 id="codes-title">🏷️ いつでも使える割引コード（タップでコピー）</h2>
       <p class="muted" style="font-size:11.5px">予約画面の「プロモーションコード」欄に入力して適用します。コードは文字をそのまま貼り付けてください。</p>
 
-      <div class="codebox hl">
-        <div class="codehead"><span class="cname">🚄 韓国 KTX・列車 10% OFF</span><span class="ctag">いちばんおすすめ</span></div>
-        <div class="coderow"><code id="code-train10">TRAIN10</code><button class="copybtn" type="button" data-code="TRAIN10" aria-label="割引コード TRAIN10 をコピー">コピー</button></div>
-        <p class="cnote">KTXなど韓国鉄道の予約で使える10%OFFコード。3月末〜4月初めの桜シーズン分は、出発の2か月前（1月29日〜2月上旬ごろ）から販売開始予定です。</p>
+      <!-- ticket 1: TRAIN10 -->
+      <div class="ticket hl">
+        <div class="tstub"><span class="ticon" aria-hidden="true">🚄</span></div>
+        <div class="tbody">
+          <p class="tcat">韓国 KTX・列車<span class="tbadge">いちばんおすすめ</span></p>
+          <p class="tdisc">10% OFF</p>
+          <div class="coderow"><code>TRAIN10</code><button class="copybtn" type="button" data-code="TRAIN10" aria-label="割引コード TRAIN10 をコピー">コピー</button></div>
+          <p class="tnote">KTXなど韓国鉄道の予約で使える10%OFFコード。3月末〜4月初めの桜シーズン分は、出発の2か月前（1月29日〜2月上旬ごろ）から販売開始予定です。</p>
+          <a class="tcta" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-code-train&amp;url=https%3A%2F%2Fjp.trip.com%2Fsale%2Fdeals%2F" target="_blank" rel="sponsored noopener noreferrer">Trip.comで予約する <span class="ar" aria-hidden="true">→</span></a>
+        </div>
       </div>
 
-      <div class="codebox">
-        <div class="codehead"><span class="cname">✈️ 航空券 700円〜2,500円 OFF</span><span class="ctag soft">ANA・JAL除外</span></div>
-        <div class="coderow"><code id="code-flight">TRIPFLIGHT26JP</code><button class="copybtn" type="button" data-code="TRIPFLIGHT26JP" aria-label="割引コード TRIPFLIGHT26JP をコピー">コピー</button></div>
-        <p class="cnote"><b>20,000円以上で700円OFF／58,000円以上で2,500円OFF。</b>ANA・JAL便は対象外です。</p>
+      <!-- ticket 2: TRIPFLIGHT26JP -->
+      <div class="ticket">
+        <div class="tstub"><span class="ticon" aria-hidden="true">✈️</span></div>
+        <div class="tbody">
+          <p class="tcat">航空券 700円〜2,500円 OFF<span class="tbadge" style="background:#E8EDFA;color:#1F3A93">ANA・JAL除外</span></p>
+          <p class="tdisc">最大 2,500円 OFF</p>
+          <div class="coderow"><code>TRIPFLIGHT26JP</code><button class="copybtn" type="button" data-code="TRIPFLIGHT26JP" aria-label="割引コード TRIPFLIGHT26JP をコピー">コピー</button></div>
+          <p class="tnote"><b>20,000円以上で700円OFF／58,000円以上で2,500円OFF。</b>ANA・JAL便は対象外です。</p>
+          <a class="tcta" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-code-flight&amp;url=https%3A%2F%2Fjp.trip.com%2Fsale%2Fdeals%2F" target="_blank" rel="sponsored noopener noreferrer">Trip.comで予約する <span class="ar" aria-hidden="true">→</span></a>
+        </div>
       </div>
 
-      <div class="codebox">
-        <div class="codehead"><span class="cname">🚗 レンタカー 8% OFF</span><span class="ctag soft">コード</span></div>
-        <div class="coderow"><code id="code-car">TRIPCAR8</code><button class="copybtn" type="button" data-code="TRIPCAR8" aria-label="割引コード TRIPCAR8 をコピー">コピー</button></div>
-        <p class="cnote">Trip.comのレンタカー予約で8%OFF。</p>
+      <!-- ticket 3: TRIPCAR8 -->
+      <div class="ticket">
+        <div class="tstub"><span class="ticon" aria-hidden="true">🚗</span></div>
+        <div class="tbody">
+          <p class="tcat">レンタカー</p>
+          <p class="tdisc">8% OFF</p>
+          <div class="coderow"><code>TRIPCAR8</code><button class="copybtn" type="button" data-code="TRIPCAR8" aria-label="割引コード TRIPCAR8 をコピー">コピー</button></div>
+          <p class="tnote">Trip.comのレンタカー予約で8%OFF。</p>
+          <a class="tcta" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-code-car&amp;url=https%3A%2F%2Fjp.trip.com%2Fsale%2Fdeals%2F" target="_blank" rel="sponsored noopener noreferrer">Trip.comで予約する <span class="ar" aria-hidden="true">→</span></a>
+        </div>
       </div>
 
-      <div class="codebox">
-        <div class="codehead"><span class="cname">🏨 ホテル初回予約 10% OFF（最大1,200円）</span><span class="ctag soft">コード不要</span></div>
-        <p class="cnote">Trip.comの新規会員登録で適用される初回ホテル予約の10%OFF（最大1,200円）。コード入力は不要です。</p>
-        <div class="hotels">
-          <a class="hotel" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-seoul2&amp;url=https%3A%2F%2Fjp.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener noreferrer" aria-label="Trip.com ソウルのホテル一覧 (Trip.com, PR)">
-            <span class="tx"><b>ソウルのホテルを探す</b><i>Trip.com 日本語ページ｜無料キャンセルプラン多数</i></span>
-            <span class="cta">見る <span class="pchip">Trip.com</span></span>
-          </a>
+      <!-- ticket 4: first hotel booking (no code) -->
+      <div class="ticket">
+        <div class="tstub"><span class="ticon" aria-hidden="true">🏨</span></div>
+        <div class="tbody">
+          <p class="tcat">ホテル初回予約<span class="tbadge" style="background:#E9F7F1;color:#0B6B57">コード不要</span></p>
+          <p class="tdisc">10% OFF <small>最大1,200円</small></p>
+          <p class="tnote">Trip.comの新規会員登録で適用される初回ホテル予約の10%OFF。コード入力は不要です。</p>
+          <a class="tcta" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-seoul2&amp;url=https%3A%2F%2Fjp.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener noreferrer">ソウルのホテルを探す <span class="ar" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -259,7 +313,7 @@
         </a>
       </div>
 
-      <a class="bigbtn" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-sakura-list&amp;url=https%3A%2F%2Fjp.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener noreferrer"><span class="bt"><svg class="triplogo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FFFFFF"/><text x="32" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#287DFA" letter-spacing="-0.5">Trip.</text></svg>ソウル（汝矣島・蚕室）のホテルを検索</span><small>日程・人数は予約画面で変更できます（PR）</small></a>
+      <a class="bigbtn" href="https://www.jdoqocy.com/click-101935041-15735051?sid=jp-tripcoupons-sakura-list&amp;url=https%3A%2F%2Fjp.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener noreferrer"><span class="bt"><svg class="triplogo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FFFFFF"/><text x="31.5" y="39.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1446A0" letter-spacing="-0.5">Trip<tspan fill="#FFB000">.</tspan></text></svg>ソウル（汝矣島・蚕室）のホテルを検索</span><small>日程・人数は予約画面で変更できます（PR）</small></a>
 
       <p class="caveat">※ 一番安い料金は「払い戻し不可」や「確認後1時間のみ無料」のことが多いので、必ず<b>「無料キャンセル」の料金と期限</b>を確認してください。期限はホテル現地時間です。無料キャンセルでも期限を過ぎるとキャンセル料がかかります。</p>
     </section>
